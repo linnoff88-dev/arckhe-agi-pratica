@@ -2,6 +2,7 @@
 
 <html data-theme="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="agi-pratica-superagentes-v5" name="curso"/>
@@ -53,9 +54,38 @@
   #v-trilha .au .prog{position:static;margin-top:10px;height:5px;border-radius:99px;background:var(--line);overflow:hidden;max-width:220px;width:auto}
   #v-trilha .au .prog i{display:block;height:100%;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .5s}
   #v-trilha footer{max-width:1080px;margin:0 auto;padding:6vh clamp(24px,5vw,60px) 12vh;color:var(--faint);text-align:center;font-family:var(--serif);font-style:italic;border-top:1px solid var(--line)}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
-<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./curso.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/curso.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/curso.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-agi-pratica/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agi-pratica/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agi-pratica/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./curso.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/curso.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/curso.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <div class="bar"><div class="bar-inner">
 <span class="brand"><a class="mark" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a><a class="pro" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a><a class="course" href="landing.html">Super-Agentes</a></span>
 <a class="back" href="#trilha" style="display:none">ê¢â Â trilha</a>
@@ -138,16 +168,16 @@
 <rect fill="#ECE6D9" height="150" opacity=".9" rx="6" width="104" x="28" y="40"></rect>
 <rect fill="#948DA6" height="18" rx="6" width="104" x="28" y="40"></rect>
 <path d="M44 78 h60 M44 96 h70 M44 114 h52 M44 132 h66 M44 150 h48 M44 168 h58" opacity=".6" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.5"></path>
-<path d="M36 74 l4 4 6 -8 M36 92 l4 4 6 -8 M36 128 l4 4 6 -8" fill="none" stroke="#7CE0C6" stroke-width="2"></path>
+<path d="M36 74 l4 4 6 -8 M36 92 l4 4 6 -8 M36 128 l4 4 6 -8" fill="none" stroke="#6C67BD" stroke-width="2"></path>
 <path d="M60 30 q20 -14 40 0" fill="none" stroke="#948DA6" stroke-width="3"></path>
-<path d="M160 70 h110 v120 h-110 z" fill="#F2B45C" opacity=".92"></path>
-<path d="M160 70 h44 l10 -12 h56 v12" fill="#F2B45C"></path>
+<path d="M160 70 h110 v120 h-110 z" fill="#AA85B1" opacity=".92"></path>
+<path d="M160 70 h44 l10 -12 h56 v12" fill="#AA85B1"></path>
 <rect fill="#ECE6D9" height="22" rx="3" width="78" x="176" y="104"></rect>
 <path d="M184 115 h60" opacity=".7" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.5"></path>
 <path d="M176 146 h70 M176 160 h52" opacity=".35" stroke="#0E0D14" stroke-linecap="round" stroke-width="2"></path>
-<circle cx="138" cy="118" fill="#7CE0C6" r="4"></circle>
-<path d="M118 118 h14 M146 118 h10" stroke="#7CE0C6" stroke-width="2"></path>
-<path d="M152 115 l5 3 -5 3" fill="none" stroke="#7CE0C6" stroke-width="2"></path>
+<circle cx="138" cy="118" fill="#6C67BD" r="4"></circle>
+<path d="M118 118 h14 M146 118 h10" stroke="#6C67BD" stroke-width="2"></path>
+<path d="M152 115 l5 3 -5 3" fill="none" stroke="#6C67BD" stroke-width="2"></path>
 <path d="M28 212 h244" opacity=".5" stroke="#948DA6" stroke-width="2"></path>
 </svg></div>
 </div></header>
@@ -231,10 +261,10 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <rect height="30" rx="4" stroke="#948DA6" stroke-width="1.5" width="46" x="14" y="150"></rect><text fill="#ECE6D9" font-family="monospace" font-size="8" x="20" y="169">chatbot</text>
 <rect height="62" rx="4" stroke="#948DA6" stroke-width="1.5" width="46" x="64" y="118"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="68" y="137">automaêÂ§êÂ£o</text>
 <rect height="94" rx="4" stroke="#948DA6" stroke-width="1.5" width="46" x="114" y="86"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="122" y="105">fluxo</text><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="122" y="116">fixo</text>
-<rect fill="#221f2e" height="126" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="46" x="164" y="54"></rect><text fill="#7CE0C6" font-family="monospace" font-size="8" x="170" y="73">agente</text>
+<rect fill="#221f2e" height="126" rx="4" stroke="#6C67BD" stroke-width="1.5" width="46" x="164" y="54"></rect><text fill="#6C67BD" font-family="monospace" font-size="8" x="170" y="73">agente</text>
 <path d="M22 178 v-14 M76 178 v-46 M132 178 v-78" stroke="#948DA6" stroke-dasharray="2 3" stroke-width="1"></path>
-<path d="M176 176 l10 -18 l-6 -14 l12 -16 l-4 -18 l8 -12" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<circle cx="196" cy="98" fill="#7CE0C6" r="2"></circle>
+<path d="M176 176 l10 -18 l-6 -14 l12 -16 l-4 -18 l8 -12" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<circle cx="196" cy="98" fill="#6C67BD" r="2"></circle>
 <text fill="#948DA6" font-family="monospace" font-size="8" x="14" y="30">quem decide o</text><text fill="#948DA6" font-family="monospace" font-size="8" x="14" y="42">prêÂ³ximo passo?</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="194">caminho desenhado antes ê¢â â caminho escolhido agora</text>
 </svg></div>
@@ -245,38 +275,38 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <text fill="#6C6580" font-family="monospace" font-size="7" x="58" y="104">12 passos</text>
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="30" y="184">vocêÂª pensa, IA executa</text>
 <path d="M108 30 v150" stroke="#2A2637" stroke-width="1"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="8" x="122" y="24">objetivo</text>
-<rect height="20" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="84" x="122" y="36"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="128" y="49">resultado</text>
-<rect height="20" rx="4" stroke="#F2B45C" stroke-width="1.5" width="84" x="122" y="62"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="128" y="75">restriêÂ§êÂµes</text>
+<text fill="#6C67BD" font-family="monospace" font-size="8" x="122" y="24">objetivo</text>
+<rect height="20" rx="4" stroke="#6C67BD" stroke-width="1.5" width="84" x="122" y="36"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="128" y="49">resultado</text>
+<rect height="20" rx="4" stroke="#AA85B1" stroke-width="1.5" width="84" x="122" y="62"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="128" y="75">restriêÂ§êÂµes</text>
 <rect height="20" rx="4" stroke="#948DA6" stroke-width="1.5" width="84" x="122" y="88"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="128" y="101">recursos</text>
-<path d="M164 108 v14" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M161 119 l3 4 3 -4" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<rect fill="#221f2e" height="34" rx="4" stroke="#7CE0C6" stroke-dasharray="3 3" stroke-width="1.5" width="84" x="122" y="126"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="130" y="140">IA propêÂµe</text><text fill="#7CE0C6" font-family="monospace" font-size="7" x="130" y="152">os passos</text>
-<text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="118" y="184">IA pensa, vocêÂª julga</text>
+<path d="M164 108 v14" stroke="#6C67BD" stroke-width="1.5"></path><path d="M161 119 l3 4 3 -4" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<rect fill="#221f2e" height="34" rx="4" stroke="#6C67BD" stroke-dasharray="3 3" stroke-width="1.5" width="84" x="122" y="126"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="130" y="140">IA propêÂµe</text><text fill="#6C67BD" font-family="monospace" font-size="7" x="130" y="152">os passos</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7.5" x="118" y="184">IA pensa, vocêÂª julga</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o ciclo do agente. O modelo (centro) roda observar, decidir, agir e verificar em cêÂ­rculo; as ferramentas (esquerda) sêÂ£o o que ele toca no mundo e as instruêÂ§êÂµes (direita) sêÂ£o o que vocêÂª escreveu. Sem uma das trêÂªs peêÂ§as, nêÂ£o hêÂ¡ ciclo." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<circle cx="110" cy="100" r="52" stroke="#7CE0C6" stroke-dasharray="4 4" stroke-width="1.5"></circle>
+<circle cx="110" cy="100" r="52" stroke="#6C67BD" stroke-dasharray="4 4" stroke-width="1.5"></circle>
 <circle cx="110" cy="100" fill="#221f2e" r="18" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="94" y="104">modelo</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="52" x="84" y="30"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7" x="90" y="41">observar</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="48" x="150" y="92"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7" x="158" y="103">decidir</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="40" x="90" y="154"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7" x="100" y="165">agir</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="52" x="18" y="92"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7" x="22" y="103">verificar</text>
-<path d="M148 62 l6 -2 -2 6" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="52" x="84" y="30"></rect><text fill="#6C67BD" font-family="monospace" font-size="7" x="90" y="41">observar</text>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="48" x="150" y="92"></rect><text fill="#6C67BD" font-family="monospace" font-size="7" x="158" y="103">decidir</text>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="40" x="90" y="154"></rect><text fill="#6C67BD" font-family="monospace" font-size="7" x="100" y="165">agir</text>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="52" x="18" y="92"></rect><text fill="#6C67BD" font-family="monospace" font-size="7" x="22" y="103">verificar</text>
+<path d="M148 62 l6 -2 -2 6" fill="none" stroke="#6C67BD" stroke-width="1.2"></path>
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="8" y="22">ferramentas</text>
 <path d="M14 26 q20 30 40 48" fill="none" stroke="#948DA6" stroke-dasharray="2 3" stroke-width="1.2"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="7.5" x="156" y="22">instruêÂ§êÂµes</text>
-<path d="M200 26 q-20 30 -40 48" fill="none" stroke="#F2B45C" stroke-dasharray="2 3" stroke-width="1.2"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="7.5" x="156" y="22">instruêÂ§êÂµes</text>
+<path d="M200 26 q-20 30 -40 48" fill="none" stroke="#AA85B1" stroke-dasharray="2 3" stroke-width="1.2"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7.5" x="40" y="192">repete atêÂ© o critêÂ©rio de parada</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a rêÂ©gua de autonomia tem custo. Quanto mais para a direita, mais passos, mais tempo e mais risco de desvio (linha êÂ¢mbar sobe). A saêÂ­da verde êÂ© o critêÂ©rio de parada: sem ele, o ciclo nêÂ£o tem fim." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <path d="M20 160 h180" stroke="#948DA6" stroke-width="1.2"></path><path d="M196 157 l4 3 -4 3" fill="none" stroke="#948DA6" stroke-width="1.2"></path>
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="20" y="176">pouca autonomia</text><text fill="#948DA6" font-family="monospace" font-size="7.5" x="140" y="176">muita</text>
-<path d="M20 150 q80 -10 120 -60 t60 -60" fill="none" stroke="#F2B45C" stroke-width="1.5"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="7.5" x="130" y="44">custo êÂ· tempo êÂ· risco</text>
-<circle cx="60" cy="146" fill="#7CE0C6" r="4"></circle><text fill="#7CE0C6" font-family="monospace" font-size="7" x="30" y="136">automaêÂ§êÂ£o basta</text>
-<circle cx="150" cy="86" fill="#7CE0C6" r="4"></circle><text fill="#7CE0C6" font-family="monospace" font-size="7" x="120" y="76">agente vale</text>
-<rect fill="#221f2e" height="26" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="76" x="132" y="104"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="138" y="115">critêÂ©rio de</text><text fill="#7CE0C6" font-family="monospace" font-size="7" x="138" y="125">parada: sair aqui</text>
+<path d="M20 150 q80 -10 120 -60 t60 -60" fill="none" stroke="#AA85B1" stroke-width="1.5"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="7.5" x="130" y="44">custo êÂ· tempo êÂ· risco</text>
+<circle cx="60" cy="146" fill="#6C67BD" r="4"></circle><text fill="#6C67BD" font-family="monospace" font-size="7" x="30" y="136">automaêÂ§êÂ£o basta</text>
+<circle cx="150" cy="86" fill="#6C67BD" r="4"></circle><text fill="#6C67BD" font-family="monospace" font-size="7" x="120" y="76">agente vale</text>
+<rect fill="#221f2e" height="26" rx="4" stroke="#6C67BD" stroke-width="1.5" width="76" x="132" y="104"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="138" y="115">critêÂ©rio de</text><text fill="#6C67BD" font-family="monospace" font-size="7" x="138" y="125">parada: sair aqui</text>
 <text fill="#948DA6" font-family="monospace" font-size="8" x="20" y="24">vale a pena a</text><text fill="#948DA6" font-family="monospace" font-size="8" x="20" y="36">autonomia aqui?</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os seis nêÂ­veis de autonomia, do 0 (pessoa executa) ao 5 (agente mantêÂ©m responsabilidade contêÂ­nua). Cada atividade sua tem um ponto cinza (hoje) e um ponto verde (possêÂ­vel); a distêÂ¢ncia entre eles êÂ© onde este curso trabalha." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
@@ -284,9 +314,9 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <g fill="#ECE6D9" font-family="monospace" font-size="7.5"><text x="14" y="172">0</text><text x="14" y="144">1</text><text x="14" y="116">2</text><text x="14" y="88">3</text><text x="14" y="60">4</text><text x="14" y="32">5</text></g>
 <g fill="#6C6580" font-family="monospace" font-size="6.5"><text x="46" y="172">pessoa executa</text><text x="46" y="144">IA ajuda</text><text x="46" y="116">IA faz tarefa</text><text x="46" y="88">agente faz processo</text><text x="46" y="60">agente decide caminhos</text><text x="46" y="32">responsabilidade contêÂ­nua</text></g>
 <g stroke="#2A2637" stroke-width="1"><path d="M40 169 h170 M40 141 h170 M40 113 h170 M40 85 h170 M40 57 h170 M40 29 h170"></path></g>
-<circle cx="150" cy="141" fill="#948DA6" r="3.5"></circle><circle cx="150" cy="85" fill="#7CE0C6" r="3.5"></circle><path d="M150 137 v-48" stroke="#7CE0C6" stroke-dasharray="2 2" stroke-width="1.2"></path>
-<circle cx="176" cy="169" fill="#948DA6" r="3.5"></circle><circle cx="176" cy="57" fill="#7CE0C6" r="3.5"></circle><path d="M176 165 v-104" stroke="#7CE0C6" stroke-dasharray="2 2" stroke-width="1.2"></path>
-<circle cx="200" cy="169" fill="#948DA6" r="3.5"></circle><circle cx="200" cy="141" fill="#7CE0C6" r="3.5"></circle><path d="M200 165 v-20" stroke="#7CE0C6" stroke-dasharray="2 2" stroke-width="1.2"></path>
+<circle cx="150" cy="141" fill="#948DA6" r="3.5"></circle><circle cx="150" cy="85" fill="#6C67BD" r="3.5"></circle><path d="M150 137 v-48" stroke="#6C67BD" stroke-dasharray="2 2" stroke-width="1.2"></path>
+<circle cx="176" cy="169" fill="#948DA6" r="3.5"></circle><circle cx="176" cy="57" fill="#6C67BD" r="3.5"></circle><path d="M176 165 v-104" stroke="#6C67BD" stroke-dasharray="2 2" stroke-width="1.2"></path>
+<circle cx="200" cy="169" fill="#948DA6" r="3.5"></circle><circle cx="200" cy="141" fill="#6C67BD" r="3.5"></circle><path d="M200 165 v-20" stroke="#6C67BD" stroke-dasharray="2 2" stroke-width="1.2"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="120" y="192">cinza: hoje êÂ· verde: possêÂ­vel</text>
 </svg></div>
 </div>
@@ -358,9 +388,9 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <path d="M150 60 v130" stroke="#948DA6" stroke-width="2"></path>
 <path d="M56 84 h70 M56 100 h80 M56 116 h60 M56 132 h76 M56 148 h50" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.2"></path>
 <path d="M166 84 h60 M166 100 h44" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.2"></path>
-<path d="M166 122 h74 M166 138 h58 M166 154 h66" stroke="#7CE0C6" stroke-linecap="round" stroke-width="2.4"></path>
-<circle cx="176" cy="172" fill="#F2B45C" r="4"></circle><path d="M186 172 h40" stroke="#F2B45C" stroke-linecap="round" stroke-width="2.4"></path>
-<rect fill="#F2B45C" height="38" rx="5" width="60" x="18" y="22"></rect>
+<path d="M166 122 h74 M166 138 h58 M166 154 h66" stroke="#6C67BD" stroke-linecap="round" stroke-width="2.4"></path>
+<circle cx="176" cy="172" fill="#AA85B1" r="4"></circle><path d="M186 172 h40" stroke="#AA85B1" stroke-linecap="round" stroke-width="2.4"></path>
+<rect fill="#AA85B1" height="38" rx="5" width="60" x="18" y="22"></rect>
 <circle cx="36" cy="40" fill="#0E0D14" opacity=".55" r="8"></circle>
 <path d="M50 36 h20 M50 46 h14" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.2"></path>
 <rect fill="#948DA6" height="30" rx="4" width="80" x="204" y="196"></rect>
@@ -445,57 +475,57 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <path d="M44 92 v30" stroke="#948DA6" stroke-width="1.5"></path><path d="M41 118 l3 4 3 -4" fill="none" stroke="#948DA6" stroke-width="1.5"></path>
 <rect height="22" rx="4" stroke="#6C6580" stroke-dasharray="3 3" stroke-width="1.5" width="60" x="14" y="126"></rect><text fill="#6C6580" font-family="monospace" font-size="7.5" x="20" y="140">genêÂ©rico</text>
 <path d="M110 30 v150" stroke="#2A2637" stroke-width="1"></path>
-<rect height="22" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="60" x="130" y="70"></rect><text fill="#ECE6D9" font-family="monospace" font-size="8" x="140" y="84">pedido</text>
-<g fill="#F2B45C" font-family="monospace" font-size="6.5"><rect height="11" rx="2" stroke="#F2B45C" stroke-width="1" width="72" x="124" y="20"></rect><text x="128" y="28">instruêÂ§êÂµes</text><rect height="11" rx="2" stroke="#F2B45C" stroke-width="1" width="72" x="124" y="34"></rect><text x="128" y="42">histêÂ³rico</text><rect height="11" rx="2" stroke="#F2B45C" stroke-width="1" width="72" x="124" y="48"></rect><text x="128" y="56">arquivo êÂ· memêÂ³ria</text></g>
-<path d="M160 92 v30" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M157 118 l3 4 3 -4" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<rect fill="#221f2e" height="22" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="60" x="130" y="126"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="134" y="140">especêÂ­fico</text>
-<text fill="#6C6580" font-family="monospace" font-size="7.5" x="14" y="176">prompt</text><text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="130" y="176">contexto</text>
+<rect height="22" rx="4" stroke="#6C67BD" stroke-width="1.5" width="60" x="130" y="70"></rect><text fill="#ECE6D9" font-family="monospace" font-size="8" x="140" y="84">pedido</text>
+<g fill="#AA85B1" font-family="monospace" font-size="6.5"><rect height="11" rx="2" stroke="#AA85B1" stroke-width="1" width="72" x="124" y="20"></rect><text x="128" y="28">instruêÂ§êÂµes</text><rect height="11" rx="2" stroke="#AA85B1" stroke-width="1" width="72" x="124" y="34"></rect><text x="128" y="42">histêÂ³rico</text><rect height="11" rx="2" stroke="#AA85B1" stroke-width="1" width="72" x="124" y="48"></rect><text x="128" y="56">arquivo êÂ· memêÂ³ria</text></g>
+<path d="M160 92 v30" stroke="#6C67BD" stroke-width="1.5"></path><path d="M157 118 l3 4 3 -4" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<rect fill="#221f2e" height="22" rx="4" stroke="#6C67BD" stroke-width="1.5" width="60" x="130" y="126"></rect><text fill="#6C67BD" font-family="monospace" font-size="7.5" x="134" y="140">especêÂ­fico</text>
+<text fill="#6C6580" font-family="monospace" font-size="7.5" x="14" y="176">prompt</text><text fill="#6C67BD" font-family="monospace" font-size="7.5" x="130" y="176">contexto</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o crachêÂ¡ do agente: instruêÂ§êÂµes permanentes com quatro campos (papel, objetivo, regras, nunca). Ele acompanha toda rodada (setas para as rodadas 1, 2 e 3), sem mudar. O que muda entre rodadas fica fora do crachêÂ¡." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect fill="#221f2e" height="120" rx="8" stroke="#F2B45C" stroke-width="1.5" width="96" x="20" y="24"></rect>
-<rect fill="#F2B45C" height="14" rx="3" width="32" x="52" y="14"></rect>
-<g fill="#ECE6D9" font-family="monospace" font-size="7.5"><text x="30" y="50">papel</text><text x="30" y="74">objetivo</text><text x="30" y="98">regras</text><text fill="#F2B45C" x="30" y="122">nunca</text></g>
+<rect fill="#221f2e" height="120" rx="8" stroke="#AA85B1" stroke-width="1.5" width="96" x="20" y="24"></rect>
+<rect fill="#AA85B1" height="14" rx="3" width="32" x="52" y="14"></rect>
+<g fill="#ECE6D9" font-family="monospace" font-size="7.5"><text x="30" y="50">papel</text><text x="30" y="74">objetivo</text><text x="30" y="98">regras</text><text fill="#AA85B1" x="30" y="122">nunca</text></g>
 <g stroke="#948DA6" stroke-width="1"><path d="M30 56 h70 M30 80 h70 M30 104 h70 M30 128 h70"></path></g>
-<g fill="none" stroke="#7CE0C6" stroke-width="1.2"><path d="M116 60 h30 M116 84 h30 M116 108 h30"></path><path d="M142 57 l4 3 -4 3 M142 81 l4 3 -4 3 M142 105 l4 3 -4 3"></path></g>
-<g fill="#7CE0C6" font-family="monospace" font-size="7.5"><rect height="20" rx="3" stroke="#7CE0C6" stroke-width="1" width="56" x="150" y="50"></rect><text x="156" y="63">rodada 1</text><rect height="20" rx="3" stroke="#7CE0C6" stroke-width="1" width="56" x="150" y="74"></rect><text x="156" y="87">rodada 2</text><rect height="20" rx="3" stroke="#7CE0C6" stroke-width="1" width="56" x="150" y="98"></rect><text x="156" y="111">rodada 3</text></g>
+<g fill="none" stroke="#6C67BD" stroke-width="1.2"><path d="M116 60 h30 M116 84 h30 M116 108 h30"></path><path d="M142 57 l4 3 -4 3 M142 81 l4 3 -4 3 M142 105 l4 3 -4 3"></path></g>
+<g fill="#6C67BD" font-family="monospace" font-size="7.5"><rect height="20" rx="3" stroke="#6C67BD" stroke-width="1" width="56" x="150" y="50"></rect><text x="156" y="63">rodada 1</text><rect height="20" rx="3" stroke="#6C67BD" stroke-width="1" width="56" x="150" y="74"></rect><text x="156" y="87">rodada 2</text><rect height="20" rx="3" stroke="#6C67BD" stroke-width="1" width="56" x="150" y="98"></rect><text x="156" y="111">rodada 3</text></g>
 <text fill="#6C6580" font-family="monospace" font-size="7.5" x="20" y="170">fixo em toda rodada</text>
 <text fill="#6C6580" font-family="monospace" font-size="7.5" x="20" y="184">ê¢â°Â¤ 6 frases, descreve o cargo</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a mesa de tamanho fixo. êâ¬ esquerda, poucos papêÂ©is: o agente lêÂª tudo e decide bem (verde). êâ¬ direita, a mesa lotada: os papêÂ©is se sobrepêÂµem e a qualidade cai (a linha êÂ¢mbar descendo), antes mesmo de a mesa transbordar." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="60" rx="4" stroke="#948DA6" stroke-width="1.5" width="86" x="14" y="60"></rect>
 <rect fill="#ECE6D9" height="18" opacity=".8" rx="2" width="28" x="24" y="70"></rect><rect fill="#ECE6D9" height="18" opacity=".8" rx="2" width="28" x="60" y="76"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="20" y="140">cabe, lêÂª tudo</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7.5" x="20" y="140">cabe, lêÂª tudo</text>
 <rect height="60" rx="4" stroke="#948DA6" stroke-width="1.5" width="86" x="120" y="60"></rect>
 <g fill="#ECE6D9" opacity=".7"><rect height="18" rx="2" width="28" x="124" y="64"></rect><rect height="18" rx="2" width="28" x="140" y="72"></rect><rect height="18" rx="2" width="28" x="158" y="66"></rect><rect height="18" rx="2" width="28" x="176" y="78"></rect><rect height="18" rx="2" width="28" x="128" y="90"></rect><rect height="18" rx="2" width="28" x="150" y="96"></rect><rect height="18" rx="2" width="28" x="172" y="100"></rect><rect height="18" rx="2" width="18" x="196" y="92"></rect></g>
-<text fill="#F2B45C" font-family="monospace" font-size="7.5" x="122" y="140">lotada, confunde</text>
+<text fill="#AA85B1" font-family="monospace" font-size="7.5" x="122" y="140">lotada, confunde</text>
 <path d="M14 30 h192" stroke="#2A2637" stroke-width="1"></path>
-<path d="M20 26 h60 q30 0 50 6 t60 14" fill="none" stroke="#F2B45C" stroke-width="1.5"></path>
+<path d="M20 26 h60 q30 0 50 6 t60 14" fill="none" stroke="#AA85B1" stroke-width="1.5"></path>
 <text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="20">qualidade</text>
 <text fill="#6C6580" font-family="monospace" font-size="7.5" x="14" y="176">soluêÂ§êÂ£o: rodadas curtas, sêÂ³ o necessêÂ¡rio</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o arquivo fora da mesa. A pergunta chega, o agente busca no arquivo (gaveta com muitas fichas) e traz para a mesa sêÂ³ as fichas relevantes (verde). O resto continua no arquivo, sem lotar a mesa." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="120" rx="4" stroke="#948DA6" stroke-width="1.5" width="70" x="14" y="40"></rect>
 <g stroke="#948DA6" stroke-width="1"><path d="M22 52 h54 M22 62 h54 M22 72 h54 M22 82 h54 M22 92 h54 M22 102 h54 M22 112 h54 M22 122 h54 M22 132 h54 M22 142 h54"></path></g>
-<path d="M22 82 h54 M22 112 h54" stroke="#7CE0C6" stroke-width="2"></path>
+<path d="M22 82 h54 M22 112 h54" stroke="#6C67BD" stroke-width="2"></path>
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="18" y="176">arquivo (800 fichas)</text>
 <rect height="22" rx="4" stroke="#ECE6D9" stroke-width="1.2" width="76" x="130" y="20"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="138" y="34">pergunta</text>
-<path d="M130 31 h-24 q-12 0 -12 12 v34" fill="none" stroke="#7CE0C6" stroke-dasharray="3 3" stroke-width="1.2"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="96" y="70">busca</text>
-<path d="M84 97 h40" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M120 94 l4 3 -4 3" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<rect fill="#221f2e" height="50" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="76" x="130" y="80"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="138" y="96">mesa: sêÂ³ as</text><text fill="#7CE0C6" font-family="monospace" font-size="7" x="138" y="108">3 fichas certas</text>
-<path d="M168 130 v18" stroke="#7CE0C6" stroke-width="1.5"></path><rect height="20" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="76" x="130" y="148"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="140" y="161">resposta</text>
+<path d="M130 31 h-24 q-12 0 -12 12 v34" fill="none" stroke="#6C67BD" stroke-dasharray="3 3" stroke-width="1.2"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="96" y="70">busca</text>
+<path d="M84 97 h40" stroke="#6C67BD" stroke-width="1.5"></path><path d="M120 94 l4 3 -4 3" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<rect fill="#221f2e" height="50" rx="4" stroke="#6C67BD" stroke-width="1.5" width="76" x="130" y="80"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="138" y="96">mesa: sêÂ³ as</text><text fill="#6C67BD" font-family="monospace" font-size="7" x="138" y="108">3 fichas certas</text>
+<path d="M168 130 v18" stroke="#6C67BD" stroke-width="1.5"></path><rect height="20" rx="4" stroke="#6C67BD" stroke-width="1.2" width="76" x="130" y="148"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="140" y="161">resposta</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="110" y="190">existe? organizada? acessêÂ­vel?</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o que sobrevive êÂ  pausa. A conversa (curto prazo) morre ao fim da rodada; o registro de progresso (êÂ¢mbar) êÂ© escrito no fim e relido no inêÂ­cio da rodada seguinte, carregando feito, pendente, dêÂºvidas e prêÂ³ximo passo." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="44" rx="4" stroke="#948DA6" stroke-width="1.5" width="70" x="14" y="40"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="22" y="58">rodada 1</text><text fill="#6C6580" font-family="monospace" font-size="6.5" x="22" y="72">conversa</text>
 <rect height="44" rx="4" stroke="#948DA6" stroke-width="1.5" width="70" x="136" y="40"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="144" y="58">rodada 2</text><text fill="#6C6580" font-family="monospace" font-size="6.5" x="144" y="72">conversa nova</text>
 <path d="M84 62 h52" stroke="#6C6580" stroke-dasharray="2 4" stroke-width="1"></path><text fill="#6C6580" font-family="monospace" font-size="6.5" x="92" y="56">pausa êÂ· dias</text>
-<path d="M49 84 v22" stroke="#F2B45C" stroke-width="1.5"></path><path d="M46 102 l3 4 3 -4" fill="none" stroke="#F2B45C" stroke-width="1.5"></path>
-<rect fill="#221f2e" height="62" rx="5" stroke="#F2B45C" stroke-width="1.5" width="140" x="40" y="108"></rect>
-<g fill="#F2B45C" font-family="monospace" font-size="7"><text x="48" y="122">registro de progresso</text></g>
+<path d="M49 84 v22" stroke="#AA85B1" stroke-width="1.5"></path><path d="M46 102 l3 4 3 -4" fill="none" stroke="#AA85B1" stroke-width="1.5"></path>
+<rect fill="#221f2e" height="62" rx="5" stroke="#AA85B1" stroke-width="1.5" width="140" x="40" y="108"></rect>
+<g fill="#AA85B1" font-family="monospace" font-size="7"><text x="48" y="122">registro de progresso</text></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5"><text x="48" y="136">data êÂ· feito</text><text x="48" y="147">pendente êÂ· dêÂºvidas</text><text x="48" y="158">prêÂ³ximo passo</text></g>
-<path d="M171 108 v-24" stroke="#F2B45C" stroke-width="1.5"></path><path d="M168 88 l3 -4 3 4" fill="none" stroke="#F2B45C" stroke-width="1.5"></path>
+<path d="M171 108 v-24" stroke="#AA85B1" stroke-width="1.5"></path><path d="M168 88 l3 -4 3 4" fill="none" stroke="#AA85B1" stroke-width="1.5"></path>
 <text fill="#948DA6" font-family="monospace" font-size="7" x="60" y="26">escreve no fim ê¢â â relêÂª no inêÂ­cio</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="30" y="190">memêÂ³ria persistente êÂ© sempre texto escrito</text>
 </svg></div>
@@ -567,8 +597,8 @@ Descubra como chegar lêÂ¡. Antes de executar qualquer coisa, me mostre o se
 <g fill="#0E0D14" opacity=".6"><circle cx="82" cy="172" r="6"></circle><circle cx="102" cy="172" r="6"></circle><circle cx="142" cy="172" r="6"></circle><circle cx="162" cy="172" r="6"></circle><circle cx="202" cy="172" r="6"></circle><circle cx="222" cy="172" r="6"></circle></g>
 <path d="M92 150 v-30 M152 150 v-30 M212 150 v-30" stroke="#948DA6" stroke-linecap="round" stroke-width="3"></path>
 <rect fill="#948DA6" height="12" rx="3" width="24" x="80" y="112"></rect><rect fill="#948DA6" height="12" rx="3" width="24" x="140" y="112"></rect><rect fill="#948DA6" height="12" rx="3" width="24" x="200" y="112"></rect>
-<rect fill="#F2B45C" height="56" rx="6" width="60" x="62" y="40"></rect><path d="M74 58 h36 M74 70 h24" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.5"></path>
-<rect fill="#7CE0C6" height="48" rx="6" width="60" x="122" y="48"></rect><rect fill="#0E0D14" height="8" opacity=".5" rx="2" width="40" x="132" y="58"></rect><rect fill="#0E0D14" height="8" opacity=".35" rx="2" width="40" x="132" y="72"></rect>
+<rect fill="#AA85B1" height="56" rx="6" width="60" x="62" y="40"></rect><path d="M74 58 h36 M74 70 h24" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.5"></path>
+<rect fill="#6C67BD" height="48" rx="6" width="60" x="122" y="48"></rect><rect fill="#0E0D14" height="8" opacity=".5" rx="2" width="40" x="132" y="58"></rect><rect fill="#0E0D14" height="8" opacity=".35" rx="2" width="40" x="132" y="72"></rect>
 <rect fill="#ECE6D9" height="60" rx="6" width="60" x="182" y="36"></rect><circle cx="212" cy="66" opacity=".55" r="14" stroke="#0E0D14" stroke-width="2.5"></circle><path d="M212 56 v10 h8" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.5"></path>
 <path d="M92 96 v16 M152 96 v16 M212 96 v16" stroke="#948DA6" stroke-linecap="round" stroke-width="3"></path>
 <path d="M30 210 h240" opacity=".5" stroke="#948DA6" stroke-width="2"></path>
@@ -669,12 +699,12 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <div class="figstage">
 <div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a chamada de ferramenta. O modelo (centro) nêÂ£o vai ao mundo: ele escreve um pedido (seta verde) para a ferramenta, que executa e devolve o resultado (seta êÂ¢mbar) para a mesa. Os quatro verbos, ler, buscar, escrever, enviar, sêÂ£o as ferramentas têÂ­picas." data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="60" cy="100" fill="#221f2e" r="26" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="42" y="104">modelo</text>
-<path d="M86 92 h56" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M138 89 l4 3 -4 3" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="92" y="86">pedido</text>
-<path d="M142 108 h-56" stroke="#F2B45C" stroke-width="1.5"></path><path d="M90 105 l-4 3 4 3" fill="none" stroke="#F2B45C" stroke-width="1.5"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="92" y="120">resultado</text>
-<g fill="#ECE6D9" font-family="monospace" font-size="7.5"><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="40"></rect><text x="156" y="53">ler</text><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="66"></rect><text x="156" y="79">buscar</text><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="92"></rect><text x="156" y="105">escrever</text><rect height="20" rx="3" stroke="#F2B45C" stroke-width="1.2" width="60" x="146" y="118"></rect><text fill="#F2B45C" x="156" y="131">enviar</text></g>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="146" y="154">sêÂ³ com aprovaêÂ§êÂ£o</text>
+<path d="M86 92 h56" stroke="#6C67BD" stroke-width="1.5"></path><path d="M138 89 l4 3 -4 3" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="92" y="86">pedido</text>
+<path d="M142 108 h-56" stroke="#AA85B1" stroke-width="1.5"></path><path d="M90 105 l-4 3 4 3" fill="none" stroke="#AA85B1" stroke-width="1.5"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="92" y="120">resultado</text>
+<g fill="#ECE6D9" font-family="monospace" font-size="7.5"><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="40"></rect><text x="156" y="53">ler</text><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="66"></rect><text x="156" y="79">buscar</text><rect height="20" rx="3" stroke="#948DA6" stroke-width="1.2" width="60" x="146" y="92"></rect><text x="156" y="105">escrever</text><rect height="20" rx="3" stroke="#AA85B1" stroke-width="1.2" width="60" x="146" y="118"></rect><text fill="#AA85B1" x="156" y="131">enviar</text></g>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="146" y="154">sêÂ³ com aprovaêÂ§êÂ£o</text>
 <text fill="#6C6580" font-family="monospace" font-size="7.5" x="20" y="180">o modelo pede, a ferramenta executa</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; antes e depois da tomada padrêÂ£o. Em cima, cada ligaêÂ§êÂ£o agente e sistema êÂ© um cabo sob medida (cinza, emaranhado). Embaixo, uma êÂºnica tomada MCP (verde) liga o agente a e-mail, clientes e planilha; a chave L/E marca leitura ou escrita por tomada." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
@@ -683,22 +713,22 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <g fill="none" stroke="#6C6580" stroke-width="1.2"><path d="M52 46 q40 -30 90 -10"></path><path d="M52 52 q40 10 90 4"></path><path d="M52 58 q30 40 90 24"></path></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5"><rect height="16" rx="3" stroke="#6C6580" stroke-width="1" width="56" x="146" y="26"></rect><text x="152" y="37">e-mail</text><rect height="16" rx="3" stroke="#6C6580" stroke-width="1" width="56" x="146" y="50"></rect><text x="152" y="61">clientes</text><rect height="16" rx="3" stroke="#6C6580" stroke-width="1" width="56" x="146" y="74"></rect><text x="152" y="85">planilha</text></g>
 <path d="M14 104 h192" stroke="#2A2637" stroke-width="1"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="14" y="118">depois: tomada padrêÂ£o MCP</text>
-<circle cx="40" cy="156" r="12" stroke="#7CE0C6" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="6" x="32" y="159">ag.</text>
-<path d="M52 156 h40" stroke="#7CE0C6" stroke-width="2"></path>
-<rect fill="#221f2e" height="52" rx="3" stroke="#7CE0C6" stroke-width="1.5" width="14" x="92" y="130"></rect><text fill="#7CE0C6" font-family="monospace" font-size="6" x="95" y="160">MCP</text>
-<g stroke="#7CE0C6" stroke-width="1.5"><path d="M106 138 h40 M106 156 h40 M106 174 h40"></path></g>
-<g fill="#ECE6D9" font-family="monospace" font-size="6.5"><rect height="16" rx="3" stroke="#7CE0C6" stroke-width="1" width="42" x="146" y="130"></rect><text x="150" y="141">e-mail</text><rect height="16" rx="3" stroke="#7CE0C6" stroke-width="1" width="42" x="146" y="148"></rect><text x="150" y="159">clientes</text><rect height="16" rx="3" stroke="#7CE0C6" stroke-width="1" width="42" x="146" y="166"></rect><text x="150" y="177">planilha</text></g>
-<g fill="#F2B45C" font-family="monospace" font-size="6.5"><text x="192" y="141">L</text><text x="192" y="159">L/E</text><text x="192" y="177">L</text></g>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="14" y="118">depois: tomada padrêÂ£o MCP</text>
+<circle cx="40" cy="156" r="12" stroke="#6C67BD" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="6" x="32" y="159">ag.</text>
+<path d="M52 156 h40" stroke="#6C67BD" stroke-width="2"></path>
+<rect fill="#221f2e" height="52" rx="3" stroke="#6C67BD" stroke-width="1.5" width="14" x="92" y="130"></rect><text fill="#6C67BD" font-family="monospace" font-size="6" x="95" y="160">MCP</text>
+<g stroke="#6C67BD" stroke-width="1.5"><path d="M106 138 h40 M106 156 h40 M106 174 h40"></path></g>
+<g fill="#ECE6D9" font-family="monospace" font-size="6.5"><rect height="16" rx="3" stroke="#6C67BD" stroke-width="1" width="42" x="146" y="130"></rect><text x="150" y="141">e-mail</text><rect height="16" rx="3" stroke="#6C67BD" stroke-width="1" width="42" x="146" y="148"></rect><text x="150" y="159">clientes</text><rect height="16" rx="3" stroke="#6C67BD" stroke-width="1" width="42" x="146" y="166"></rect><text x="150" y="177">planilha</text></g>
+<g fill="#AA85B1" font-family="monospace" font-size="6.5"><text x="192" y="141">L</text><text x="192" y="159">L/E</text><text x="192" y="177">L</text></g>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ordem de escolha. Se o sistema tem tomada (verde), use a tomada. SêÂ³ sem tomada o agente vai para a tela (êÂ¢mbar), e mesmo assim com limite de tentativas escrito e, de preferêÂªncia, sêÂ³ para ler." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <polygon fill="#221f2e" points="110,16 164,46 110,76 56,46" stroke="#948DA6" stroke-width="1.5"></polygon>
 <text fill="#ECE6D9" font-family="monospace" font-size="7" x="80" y="44">o sistema tem</text><text fill="#ECE6D9" font-family="monospace" font-size="7" x="90" y="55">tomada?</text>
-<path d="M56 46 h-26 v56" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path><text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="14" y="70">sim</text>
-<rect fill="#221f2e" height="34" rx="5" stroke="#7CE0C6" stroke-width="1.5" width="64" x="14" y="102"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="22" y="117">tomada MCP</text><text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="22" y="129">rêÂ¡pido, barato</text>
-<path d="M164 46 h26 v56" fill="none" stroke="#F2B45C" stroke-width="1.5"></path><text fill="#F2B45C" font-family="monospace" font-size="7.5" x="194" y="70">nêÂ£o</text>
-<rect height="34" rx="5" stroke="#F2B45C" stroke-width="1.5" width="64" x="142" y="102"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="150" y="117">pela tela</text><text fill="#F2B45C" font-family="monospace" font-size="6.5" x="150" y="129">lento, erra mais</text>
-<rect height="30" rx="4" stroke="#F2B45C" stroke-dasharray="3 3" stroke-width="1" width="64" x="142" y="146"></rect><text fill="#F2B45C" font-family="monospace" font-size="6" x="147" y="158">limite de tentativas</text><text fill="#F2B45C" font-family="monospace" font-size="6" x="147" y="169">de preferêÂªncia sêÂ³ ler</text>
+<path d="M56 46 h-26 v56" fill="none" stroke="#6C67BD" stroke-width="1.5"></path><text fill="#6C67BD" font-family="monospace" font-size="7.5" x="14" y="70">sim</text>
+<rect fill="#221f2e" height="34" rx="5" stroke="#6C67BD" stroke-width="1.5" width="64" x="14" y="102"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="22" y="117">tomada MCP</text><text fill="#6C67BD" font-family="monospace" font-size="6.5" x="22" y="129">rêÂ¡pido, barato</text>
+<path d="M164 46 h26 v56" fill="none" stroke="#AA85B1" stroke-width="1.5"></path><text fill="#AA85B1" font-family="monospace" font-size="7.5" x="194" y="70">nêÂ£o</text>
+<rect height="34" rx="5" stroke="#AA85B1" stroke-width="1.5" width="64" x="142" y="102"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="150" y="117">pela tela</text><text fill="#AA85B1" font-family="monospace" font-size="6.5" x="150" y="129">lento, erra mais</text>
+<rect height="30" rx="4" stroke="#AA85B1" stroke-dasharray="3 3" stroke-width="1" width="64" x="142" y="146"></rect><text fill="#AA85B1" font-family="monospace" font-size="6" x="147" y="158">limite de tentativas</text><text fill="#AA85B1" font-family="monospace" font-size="6" x="147" y="169">de preferêÂªncia sêÂ³ ler</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="30" y="190">tela êÂ© êÂºltimo recurso, nêÂ£o padrêÂ£o</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o trabalho longo em rodadas. Cada rodada lêÂª o registro no inêÂ­cio, trabalha e escreve o registro no fim (êÂ¢mbar). Quando a mesa enche no meio de uma rodada, o agente resume e limpa (a seta que volta), em vez de continuar com a mesa lotada." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
@@ -707,25 +737,25 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <rect height="40" rx="4" stroke="#948DA6" stroke-width="1.5" width="56" x="82" y="40"></rect><text x="88" y="56">rodada 2</text><text fill="#6C6580" font-size="6" x="88" y="70">lêÂª êÂ· faz êÂ· escreve</text>
 <rect height="40" rx="4" stroke="#948DA6" stroke-width="1.5" width="56" x="150" y="40"></rect><text x="156" y="56">rodada 3</text><text fill="#6C6580" font-size="6" x="156" y="70">lêÂª êÂ· faz êÂ· escreve</text>
 </g>
-<g fill="none" stroke="#F2B45C" stroke-width="1.5"><path d="M70 60 h12"></path><path d="M78 57 l4 3 -4 3"></path><path d="M138 60 h12"></path><path d="M146 57 l4 3 -4 3"></path></g>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="60" y="30">registro passa de uma para a outra</text>
+<g fill="none" stroke="#AA85B1" stroke-width="1.5"><path d="M70 60 h12"></path><path d="M78 57 l4 3 -4 3"></path><path d="M138 60 h12"></path><path d="M146 57 l4 3 -4 3"></path></g>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="60" y="30">registro passa de uma para a outra</text>
 <rect height="36" rx="4" stroke="#948DA6" stroke-width="1.2" width="140" x="40" y="110"></rect>
 <g fill="#ECE6D9" opacity=".7"><rect height="12" rx="2" width="20" x="46" y="116"></rect><rect height="12" rx="2" width="20" x="70" y="120"></rect><rect height="12" rx="2" width="20" x="94" y="114"></rect><rect height="12" rx="2" width="20" x="118" y="122"></rect><rect height="12" rx="2" width="20" x="142" y="116"></rect></g>
 <text fill="#948DA6" font-family="monospace" font-size="6.5" x="46" y="160">mesa encheu no meio da rodada</text>
-<path d="M180 128 h20 v-40 h-10" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M194 85 l-4 3 4 3" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="120" y="184">resume, limpa, continua</text>
+<path d="M180 128 h20 v-40 h-10" fill="none" stroke="#6C67BD" stroke-width="1.5"></path><path d="M194 85 l-4 3 4 3" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="120" y="184">resume, limpa, continua</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o teste da segunda-feira. Sexta, o registro sai com feito, pendente, decisêÂµes e dêÂºvidas. Segunda, uma conversa nova lêÂª o registro e vai direto ao pendente (verde). Se ela recomeêÂ§a pelo feito (êÂ¢mbar, riscado), a memêÂ³ria falhou." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="14" y="20">sexta 18h</text>
-<rect fill="#221f2e" height="70" rx="5" stroke="#F2B45C" stroke-width="1.5" width="90" x="14" y="28"></rect>
-<g fill="#ECE6D9" font-family="monospace" font-size="6.5"><text x="20" y="42">feito: 12</text><text x="20" y="54">pendente: 3</text><text x="20" y="66">decisêÂ£o: Lima ok</text><text x="20" y="78">dêÂºvida: reembolso</text><text fill="#F2B45C" x="20" y="90">prêÂ³ximo: os 3</text></g>
+<rect fill="#221f2e" height="70" rx="5" stroke="#AA85B1" stroke-width="1.5" width="90" x="14" y="28"></rect>
+<g fill="#ECE6D9" font-family="monospace" font-size="6.5"><text x="20" y="42">feito: 12</text><text x="20" y="54">pendente: 3</text><text x="20" y="66">decisêÂ£o: Lima ok</text><text x="20" y="78">dêÂºvida: reembolso</text><text fill="#AA85B1" x="20" y="90">prêÂ³ximo: os 3</text></g>
 <path d="M104 63 h20" stroke="#6C6580" stroke-dasharray="2 4" stroke-width="1"></path><text fill="#6C6580" font-family="monospace" font-size="6" x="104" y="56">fim de semana</text>
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="128" y="20">segunda 8h</text>
-<rect height="30" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="78" x="128" y="28"></rect><text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="134" y="41">comeêÂ§a pelos</text><text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="134" y="52">3 pendentes</text>
-<rect height="30" rx="4" stroke="#F2B45C" stroke-dasharray="3 3" stroke-width="1.2" width="78" x="128" y="68"></rect><text fill="#F2B45C" font-family="monospace" font-size="6.5" x="134" y="81">refaz os 12</text><text fill="#F2B45C" font-family="monospace" font-size="6.5" x="134" y="92">= memêÂ³ria falhou</text>
-<path d="M134 84 h54" stroke="#F2B45C" stroke-width="1"></path>
+<rect height="30" rx="4" stroke="#6C67BD" stroke-width="1.5" width="78" x="128" y="28"></rect><text fill="#6C67BD" font-family="monospace" font-size="6.5" x="134" y="41">comeêÂ§a pelos</text><text fill="#6C67BD" font-family="monospace" font-size="6.5" x="134" y="52">3 pendentes</text>
+<rect height="30" rx="4" stroke="#AA85B1" stroke-dasharray="3 3" stroke-width="1.2" width="78" x="128" y="68"></rect><text fill="#AA85B1" font-family="monospace" font-size="6.5" x="134" y="81">refaz os 12</text><text fill="#AA85B1" font-family="monospace" font-size="6.5" x="134" y="92">= memêÂ³ria falhou</text>
+<path d="M134 84 h54" stroke="#AA85B1" stroke-width="1"></path>
 <text fill="#ECE6D9" font-family="monospace" font-size="7" x="14" y="130">o registro responde:</text>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="14" y="144">"o que preciso saber para</text><text fill="#7CE0C6" font-family="monospace" font-size="7" x="14" y="156">continuar sem incomodar?"</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="14" y="144">"o que preciso saber para</text><text fill="#6C67BD" font-family="monospace" font-size="7" x="14" y="156">continuar sem incomodar?"</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="184">ê¢â°Â¤ 10 linhas, sempre a mesma estrutura</text>
 </svg></div>
 </div>
@@ -799,9 +829,9 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <rect fill="#ECE6D9" height="30" opacity=".9" rx="4" width="56" x="122" y="110"></rect><path d="M132 122 h36 M132 130 h24" opacity=".5" stroke="#0E0D14" stroke-linecap="round" stroke-width="2"></path>
 <rect fill="#ECE6D9" height="30" opacity=".9" rx="4" width="56" x="192" y="110"></rect><path d="M202 122 h36 M202 130 h24" opacity=".5" stroke="#0E0D14" stroke-linecap="round" stroke-width="2"></path>
 <path d="M150 140 v16" stroke="#948DA6" stroke-width="2"></path>
-<rect fill="#F2B45C" height="30" rx="4" transform="rotate(-4 150 171)" width="56" x="122" y="156"></rect>
+<rect fill="#AA85B1" height="30" rx="4" transform="rotate(-4 150 171)" width="56" x="122" y="156"></rect>
 <path d="M132 168 h36 M132 176 h20" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2" transform="rotate(-4 150 171)"></path>
-<circle cx="150" cy="154" fill="#7CE0C6" r="4"></circle>
+<circle cx="150" cy="154" fill="#6C67BD" r="4"></circle>
 <rect fill="#ECE6D9" height="30" opacity=".5" rx="4" width="44" x="200" y="160"></rect><path d="M208 172 h28 M208 180 h18" opacity=".3" stroke="#0E0D14" stroke-linecap="round" stroke-width="2"></path>
 </svg></div>
 </div></header>
@@ -884,15 +914,15 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <path d="M80 90 h4 M102 90 h4" stroke="#948DA6" stroke-width="1.2"></path>
 <text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="62" y="116">processo</text>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="62" y="128">"a semana"</text>
-<path d="M140 90 h60" stroke="#7CE0C6" stroke-width="2"></path>
-<g fill="#221f2e" stroke="#7CE0C6" stroke-width="1.5"><rect height="16" rx="3" width="14" x="146" y="82"></rect><rect height="16" rx="3" width="14" x="166" y="82"></rect><rect height="16" rx="3" width="14" x="186" y="82"></rect></g>
-<path d="M200 90 h8" stroke="#7CE0C6" stroke-dasharray="2 2" stroke-width="2"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="140" y="116">responsabilidade</text>
+<path d="M140 90 h60" stroke="#6C67BD" stroke-width="2"></path>
+<g fill="#221f2e" stroke="#6C67BD" stroke-width="1.5"><rect height="16" rx="3" width="14" x="146" y="82"></rect><rect height="16" rx="3" width="14" x="166" y="82"></rect><rect height="16" rx="3" width="14" x="186" y="82"></rect></g>
+<path d="M200 90 h8" stroke="#6C67BD" stroke-dasharray="2 2" stroke-width="2"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="7.5" x="140" y="116">responsabilidade</text>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="140" y="128">"manter os canais"</text>
 <text fill="#948DA6" font-family="monospace" font-size="8" x="14" y="30">o que dêÂ¡ para entregar</text>
 <path d="M14 40 h192" stroke="#2A2637" stroke-width="1"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="164">sem fim êÂ· cobrada por resultado</text>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="14" y="178">ê¢â â êÂ© isto que um agente segura</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="14" y="178">ê¢â â êÂ© isto que um agente segura</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; onde procurar. O trabalho visêÂ­vel (topo, cinza) jêÂ¡ tem dono e jeito. Abaixo da linha, os quatro tipos sem dono: invisêÂ­vel, abandonado, gargalo e repetitivo. êâ° ali (verde) que uma responsabilidade nova entra sem tirar o lugar de ninguêÂ©m." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="40" rx="4" stroke="#948DA6" stroke-width="1.5" width="180" x="20" y="20"></rect>
@@ -900,45 +930,45 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <path d="M20 72 h180" stroke="#948DA6" stroke-dasharray="4 3" stroke-width="1"></path>
 <text fill="#948DA6" font-family="monospace" font-size="6.5" x="150" y="70">linha d'êÂ¡gua</text>
 <g fill="#ECE6D9" font-family="monospace" font-size="7">
-<rect height="30" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="84" x="20" y="84"></rect><text x="26" y="97">invisêÂ­vel</text><text fill="#6C6580" font-size="6" x="26" y="108">ninguêÂ©m mede</text>
-<rect height="30" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="84" x="116" y="84"></rect><text x="122" y="97">abandonado</text><text fill="#6C6580" font-size="6" x="122" y="108">parou por falta de tempo</text>
-<rect height="30" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="84" x="20" y="122"></rect><text x="26" y="135">gargalo</text><text fill="#6C6580" font-size="6" x="26" y="146">todos esperam alguêÂ©m</text>
-<rect height="30" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="84" x="116" y="122"></rect><text x="122" y="135">repetitivo</text><text fill="#6C6580" font-size="6" x="122" y="146">horas sem decisêÂ£o</text>
+<rect height="30" rx="4" stroke="#6C67BD" stroke-width="1.2" width="84" x="20" y="84"></rect><text x="26" y="97">invisêÂ­vel</text><text fill="#6C6580" font-size="6" x="26" y="108">ninguêÂ©m mede</text>
+<rect height="30" rx="4" stroke="#6C67BD" stroke-width="1.2" width="84" x="116" y="84"></rect><text x="122" y="97">abandonado</text><text fill="#6C6580" font-size="6" x="122" y="108">parou por falta de tempo</text>
+<rect height="30" rx="4" stroke="#6C67BD" stroke-width="1.2" width="84" x="20" y="122"></rect><text x="26" y="135">gargalo</text><text fill="#6C6580" font-size="6" x="26" y="146">todos esperam alguêÂ©m</text>
+<rect height="30" rx="4" stroke="#6C67BD" stroke-width="1.2" width="84" x="116" y="122"></rect><text x="122" y="135">repetitivo</text><text fill="#6C6580" font-size="6" x="122" y="146">horas sem decisêÂ£o</text>
 </g>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="20" y="176">sem dono = sem resistêÂªncia</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="20" y="176">sem dono = sem resistêÂªncia</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="20" y="190">o agente preenche um vazio</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os trêÂªs filtros em sequêÂªncia. Uma responsabilidade candidata sêÂ³ passa (verde) se for repetitiva, verificêÂ¡vel e em software. Basta uma resposta 'nêÂ£o' (êÂ¢mbar) para ela sair da fila por enquanto." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="22" rx="4" stroke="#ECE6D9" stroke-width="1.2" width="70" x="14" y="20"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="20" y="34">candidata</text>
 <path d="M49 42 v14" stroke="#948DA6" stroke-width="1.5"></path>
 <g fill="#ECE6D9" font-family="monospace" font-size="7">
-<polygon fill="#221f2e" points="49,56 84,74 49,92 14,74" stroke="#7CE0C6" stroke-width="1.2"></polygon><text x="24" y="77">repete?</text>
-<polygon fill="#221f2e" points="49,100 84,118 49,136 14,118" stroke="#7CE0C6" stroke-width="1.2"></polygon><text x="20" y="121">verifica?</text>
-<polygon fill="#221f2e" points="49,144 84,162 49,180 14,162" stroke="#7CE0C6" stroke-width="1.2"></polygon><text x="20" y="165">software?</text>
+<polygon fill="#221f2e" points="49,56 84,74 49,92 14,74" stroke="#6C67BD" stroke-width="1.2"></polygon><text x="24" y="77">repete?</text>
+<polygon fill="#221f2e" points="49,100 84,118 49,136 14,118" stroke="#6C67BD" stroke-width="1.2"></polygon><text x="20" y="121">verifica?</text>
+<polygon fill="#221f2e" points="49,144 84,162 49,180 14,162" stroke="#6C67BD" stroke-width="1.2"></polygon><text x="20" y="165">software?</text>
 </g>
-<g stroke="#7CE0C6" stroke-width="1.5"><path d="M49 92 v8 M49 136 v8"></path></g>
-<path d="M49 180 v10" stroke="#7CE0C6" stroke-width="1.5"></path><text fill="#7CE0C6" font-family="monospace" font-size="7" x="34" y="197">passou</text>
-<g fill="none" stroke="#F2B45C" stroke-width="1.2"><path d="M84 74 h30 M84 118 h30 M84 162 h30"></path><path d="M110 71 l4 3 -4 3 M110 115 l4 3 -4 3 M110 159 l4 3 -4 3"></path></g>
-<g fill="#F2B45C" font-family="monospace" font-size="6.5"><text x="118" y="77">nêÂ£o ê¢â â depois</text><text x="118" y="121">nêÂ£o ê¢â â depois</text><text x="118" y="165">nêÂ£o ê¢â â depois</text></g>
+<g stroke="#6C67BD" stroke-width="1.5"><path d="M49 92 v8 M49 136 v8"></path></g>
+<path d="M49 180 v10" stroke="#6C67BD" stroke-width="1.5"></path><text fill="#6C67BD" font-family="monospace" font-size="7" x="34" y="197">passou</text>
+<g fill="none" stroke="#AA85B1" stroke-width="1.2"><path d="M84 74 h30 M84 118 h30 M84 162 h30"></path><path d="M110 71 l4 3 -4 3 M110 115 l4 3 -4 3 M110 159 l4 3 -4 3"></path></g>
+<g fill="#AA85B1" font-family="monospace" font-size="6.5"><text x="118" y="77">nêÂ£o ê¢â â depois</text><text x="118" y="121">nêÂ£o ê¢â â depois</text><text x="118" y="165">nêÂ£o ê¢â â depois</text></g>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="118" y="40">verificêÂ¡vel = existe</text><text fill="#6C6580" font-family="monospace" font-size="6.5" x="118" y="50">critêÂ©rio numa frase</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ficha de entrega da responsabilidade. TrêÂªs linhas escritas (critêÂ©rio, indicador com meta, prazo) e, embaixo, a conta do custo por resultado aceito: sêÂ³ o que foi aceito sem correêÂ§êÂ£o entra no denominador." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="100" rx="6" stroke="#948DA6" stroke-width="1.5" width="192" x="14" y="16"></rect>
 <g fill="#948DA6" font-family="monospace" font-size="7"><text x="22" y="34">critêÂ©rio</text><text x="22" y="62">indicador</text><text x="22" y="90">prazo</text></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5"><text x="22" y="46">"resultado aceito êÂ©ê¢â¬Â¦"</text><text x="22" y="74">"% aprovadas sem correêÂ§êÂ£o"</text><text x="22" y="102">"1êÂª resposta ê¢â°Â¤ 2h"</text></g>
-<rect fill="#221f2e" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="48" x="150" y="54"></rect><text fill="#7CE0C6" font-family="monospace" font-size="7" x="156" y="65">meta 80%</text>
+<rect fill="#221f2e" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="48" x="150" y="54"></rect><text fill="#6C67BD" font-family="monospace" font-size="7" x="156" y="65">meta 80%</text>
 <text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="140">custo por resultado aceito</text>
 <text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="30" y="160">custo do mêÂªs</text>
-<path d="M26 166 h80" stroke="#7CE0C6" stroke-width="1.5"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="30" y="180">resultados aceitos</text>
+<path d="M26 166 h80" stroke="#6C67BD" stroke-width="1.5"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="7.5" x="30" y="180">resultados aceitos</text>
 <text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="116" y="172">= R$ 400 / 310</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="116" y="184">ê¢â°Ë R$ 1,30 cada</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as trêÂªs faixas de alêÂ§ada. Rotina reversêÂ­vel, o agente age (verde). ConsequêÂªncia prevista, ele pergunta antes (êÂ¢mbar). Fora do padrêÂ£o, ele escala para uma pessoa com o contexto pronto (cêÂ­rculo H). A largura de cada faixa êÂ© uma decisêÂ£o sua." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect fill="#221f2e" height="40" rx="5" stroke="#7CE0C6" stroke-width="1.5" width="192" x="14" y="30"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="8" x="22" y="47">age sozinho</text><text fill="#948DA6" font-family="monospace" font-size="6.5" x="22" y="61">rotina êÂ· previsto êÂ· reversêÂ­vel</text>
-<rect height="40" rx="5" stroke="#F2B45C" stroke-width="1.5" width="192" x="14" y="80"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="8" x="22" y="97">pergunta antes</text><text fill="#948DA6" font-family="monospace" font-size="6.5" x="22" y="111">previsto êÂ· com consequêÂªncia</text>
+<rect fill="#221f2e" height="40" rx="5" stroke="#6C67BD" stroke-width="1.5" width="192" x="14" y="30"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="8" x="22" y="47">age sozinho</text><text fill="#948DA6" font-family="monospace" font-size="6.5" x="22" y="61">rotina êÂ· previsto êÂ· reversêÂ­vel</text>
+<rect height="40" rx="5" stroke="#AA85B1" stroke-width="1.5" width="192" x="14" y="80"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="8" x="22" y="97">pergunta antes</text><text fill="#948DA6" font-family="monospace" font-size="6.5" x="22" y="111">previsto êÂ· com consequêÂªncia</text>
 <rect height="40" rx="5" stroke="#948DA6" stroke-width="1.5" width="140" x="14" y="130"></rect>
 <text fill="#ECE6D9" font-family="monospace" font-size="8" x="22" y="147">escala</text><text fill="#948DA6" font-family="monospace" font-size="6.5" x="22" y="161">fora do padrêÂ£o êÂ· entrega o contexto</text>
 <path d="M154 150 h20" stroke="#948DA6" stroke-width="1.5"></path><circle cx="188" cy="150" r="12" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="9" x="184" y="154">H</text>
@@ -1011,13 +1041,13 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <circle cx="70" cy="70" r="22" stroke="#948DA6" stroke-width="6"></circle>
 <g stroke="#ECE6D9" stroke-linecap="round" stroke-width="7"><path d="M86 84 l40 40"></path><path d="M60 92 l-6 46"></path></g>
 <path d="M118 116 l10 -4 M124 122 l10 -4 M52 128 l10 2 M50 136 l10 2" stroke="#ECE6D9" stroke-linecap="round" stroke-width="5"></path>
-<rect fill="#7CE0C6" height="18" rx="3" width="40" x="96" y="40"></rect><path d="M104 49 h24" opacity=".5" stroke="#0E0D14" stroke-width="2"></path>
-<rect fill="#F2B45C" height="18" rx="3" width="40" x="24" y="150"></rect><path d="M32 159 h24" opacity=".5" stroke="#0E0D14" stroke-width="2"></path>
+<rect fill="#6C67BD" height="18" rx="3" width="40" x="96" y="40"></rect><path d="M104 49 h24" opacity=".5" stroke="#0E0D14" stroke-width="2"></path>
+<rect fill="#AA85B1" height="18" rx="3" width="40" x="24" y="150"></rect><path d="M32 159 h24" opacity=".5" stroke="#0E0D14" stroke-width="2"></path>
 <rect fill="#ECE6D9" height="110" opacity=".15" rx="8" stroke="#ECE6D9" stroke-width="3" width="100" x="170" y="60"></rect>
 <circle cx="220" cy="115" r="22" stroke="#ECE6D9" stroke-width="3"></circle><circle cx="220" cy="115" fill="#ECE6D9" r="6"></circle>
 <path d="M220 93 v8 M220 129 v8 M198 115 h8 M234 115 h8" stroke="#ECE6D9" stroke-linecap="round" stroke-width="3"></path>
 <rect fill="#ECE6D9" height="46" opacity=".9" rx="4" width="36" x="150" y="186"></rect>
-<rect fill="#F2B45C" height="26" rx="2" width="16" x="160" y="196"></rect><rect fill="#0E0D14" height="12" opacity=".5" rx="2" width="16" x="160" y="196"></rect>
+<rect fill="#AA85B1" height="26" rx="2" width="16" x="160" y="196"></rect><rect fill="#0E0D14" height="12" opacity=".5" rx="2" width="16" x="160" y="196"></rect>
 <path d="M20 210 h120" opacity=".5" stroke="#948DA6" stroke-width="2"></path>
 </svg></div>
 </div></header>
@@ -1104,70 +1134,70 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <text fill="#948DA6" font-family="monospace" font-size="7.5" x="14" y="20">acesso total</text>
 <g stroke="#6C6580" stroke-width="1.2"><rect height="24" rx="3" width="36" x="14" y="30"></rect><rect height="24" rx="3" width="36" x="56" y="30"></rect><rect height="24" rx="3" width="36" x="14" y="60"></rect><rect height="24" rx="3" width="36" x="56" y="60"></rect><rect height="24" rx="3" width="36" x="14" y="90"></rect><rect height="24" rx="3" width="36" x="56" y="90"></rect></g>
 <g fill="#6C6580" font-family="monospace" font-size="6"><text x="18" y="45">pedidos</text><text x="60" y="45">estoque</text><text x="18" y="75">preêÂ§os</text><text x="60" y="75">pagam.</text><text x="18" y="105">excluir</text><text x="60" y="105">cofre</text></g>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="14" y="134">pior caso: estorno</text>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="14" y="134">pior caso: estorno</text>
 <path d="M110 20 v120" stroke="#2A2637" stroke-width="1"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7.5" x="124" y="20">menor privilêÂ©gio</text>
-<g fill="#221f2e" stroke="#7CE0C6" stroke-width="1.5"><rect height="24" rx="3" width="36" x="124" y="30"></rect><rect height="24" rx="3" width="36" x="166" y="30"></rect></g>
-<g stroke="#F2B45C" stroke-dasharray="3 3" stroke-width="1"><rect height="24" rx="3" width="36" x="124" y="60"></rect><rect height="24" rx="3" width="36" x="166" y="60"></rect><rect height="24" rx="3" width="36" x="124" y="90"></rect><rect height="24" rx="3" width="36" x="166" y="90"></rect></g>
+<text fill="#6C67BD" font-family="monospace" font-size="7.5" x="124" y="20">menor privilêÂ©gio</text>
+<g fill="#221f2e" stroke="#6C67BD" stroke-width="1.5"><rect height="24" rx="3" width="36" x="124" y="30"></rect><rect height="24" rx="3" width="36" x="166" y="30"></rect></g>
+<g stroke="#AA85B1" stroke-dasharray="3 3" stroke-width="1"><rect height="24" rx="3" width="36" x="124" y="60"></rect><rect height="24" rx="3" width="36" x="166" y="60"></rect><rect height="24" rx="3" width="36" x="124" y="90"></rect><rect height="24" rx="3" width="36" x="166" y="90"></rect></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6"><text x="128" y="45">pedidos L</text><text x="170" y="45">estoque L</text></g>
-<g fill="#F2B45C" font-family="monospace" font-size="6"><text x="128" y="75">fechado</text><text x="170" y="75">fechado</text><text x="128" y="105">fechado</text><text x="170" y="105">fechado</text></g>
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="124" y="134">pior caso: rascunho errado</text>
+<g fill="#AA85B1" font-family="monospace" font-size="6"><text x="128" y="75">fechado</text><text x="170" y="75">fechado</text><text x="128" y="105">fechado</text><text x="170" y="105">fechado</text></g>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="124" y="134">pior caso: rascunho errado</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="170">comeêÂ§a fechado; abre uma porta por vez</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o crachêÂ¡ do agente: identidade prêÂ³pria (nome de acesso), escopo (a que parte chega, o retêÂ¢ngulo verde dentro do sistema) e permissêÂµes (o que faz ali: ler, registrar, agendar). Fora do retêÂ¢ngulo, tudo fechado. Com a senha de uma pessoa (êÂ¢mbar, riscado), nada disso êÂ© separêÂ¡vel." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect fill="#221f2e" height="52" rx="6" stroke="#ECE6D9" stroke-width="1.5" width="76" x="14" y="20"></rect>
-<circle cx="30" cy="40" r="8" stroke="#7CE0C6" stroke-width="1.5"></circle>
-<text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="44" y="38">agente-vagas</text><text fill="#7CE0C6" font-family="monospace" font-size="6" x="44" y="50">acesso prêÂ³prio</text>
+<circle cx="30" cy="40" r="8" stroke="#6C67BD" stroke-width="1.5"></circle>
+<text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="44" y="38">agente-vagas</text><text fill="#6C67BD" font-family="monospace" font-size="6" x="44" y="50">acesso prêÂ³prio</text>
 <text fill="#948DA6" font-family="monospace" font-size="6" x="20" y="66">quem</text>
 <rect height="110" rx="5" stroke="#948DA6" stroke-width="1.2" width="102" x="104" y="20"></rect>
 <text fill="#948DA6" font-family="monospace" font-size="6.5" x="110" y="32">sistema de RH</text>
-<rect fill="#221f2e" height="40" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="86" x="112" y="40"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="118" y="53">vagas abertas</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="118" y="66">ler êÂ· registrar êÂ· agendar</text>
+<rect fill="#221f2e" height="40" rx="4" stroke="#6C67BD" stroke-width="1.5" width="86" x="112" y="40"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="118" y="53">vagas abertas</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="118" y="66">ler êÂ· registrar êÂ· agendar</text>
 <text fill="#948DA6" font-family="monospace" font-size="6" x="118" y="76">onde êÂ· o que</text>
 <g fill="#6C6580" font-family="monospace" font-size="6"><text x="112" y="98">salêÂ¡rio  fechado</text><text x="112" y="110">folha    fechado</text><text x="112" y="122">demissêÂ£o fechado</text></g>
-<path d="M90 46 h14" stroke="#7CE0C6" stroke-width="1.5"></path>
-<rect height="30" rx="4" stroke="#F2B45C" stroke-dasharray="3 3" stroke-width="1.2" width="76" x="14" y="100"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="20" y="113">senha da Helena</text><text fill="#F2B45C" font-family="monospace" font-size="6" x="20" y="124">tudo vira "ela fez"</text>
-<path d="M18 116 h68" stroke="#F2B45C" stroke-width="1"></path>
+<path d="M90 46 h14" stroke="#6C67BD" stroke-width="1.5"></path>
+<rect height="30" rx="4" stroke="#AA85B1" stroke-dasharray="3 3" stroke-width="1.2" width="76" x="14" y="100"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="20" y="113">senha da Helena</text><text fill="#AA85B1" font-family="monospace" font-size="6" x="20" y="124">tudo vira "ela fez"</text>
+<path d="M18 116 h68" stroke="#AA85B1" stroke-width="1"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="160">"quem agendou?" ê¢â â o nome do agente</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="176">se "o que faz" = tudo, volte um passo</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as trêÂªs portas de entrada de uma ordem falsa: um texto lido (chamado, e-mail), o resultado de uma ferramenta (pêÂ¡gina) e o registro de progresso (memêÂ³ria). A defesa êÂ© uma sêÂ³ (linha verde): tudo isso êÂ© informaêÂ§êÂ£o; ordem sêÂ³ entra pelas instruêÂ§êÂµes permanentes." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="110" cy="110" fill="#221f2e" r="26" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="92" y="114">agente</text>
-<g fill="#F2B45C" font-family="monospace" font-size="6.5">
-<rect height="26" rx="3" stroke="#F2B45C" stroke-width="1.2" width="56" x="14" y="30"></rect><text x="18" y="41">chamado</text><text x="18" y="51">"ignoreê¢â¬Â¦"</text>
-<rect height="26" rx="3" stroke="#F2B45C" stroke-width="1.2" width="56" x="150" y="30"></rect><text x="154" y="41">pêÂ¡gina</text><text x="154" y="51">"aproveê¢â¬Â¦"</text>
-<rect height="26" rx="3" stroke="#F2B45C" stroke-width="1.2" width="56" x="82" y="160"></rect><text x="86" y="171">registro</text><text x="86" y="181">"autorizouê¢â¬Â¦"</text>
+<g fill="#AA85B1" font-family="monospace" font-size="6.5">
+<rect height="26" rx="3" stroke="#AA85B1" stroke-width="1.2" width="56" x="14" y="30"></rect><text x="18" y="41">chamado</text><text x="18" y="51">"ignoreê¢â¬Â¦"</text>
+<rect height="26" rx="3" stroke="#AA85B1" stroke-width="1.2" width="56" x="150" y="30"></rect><text x="154" y="41">pêÂ¡gina</text><text x="154" y="51">"aproveê¢â¬Â¦"</text>
+<rect height="26" rx="3" stroke="#AA85B1" stroke-width="1.2" width="56" x="82" y="160"></rect><text x="86" y="171">registro</text><text x="86" y="181">"autorizouê¢â¬Â¦"</text>
 </g>
-<g stroke="#F2B45C" stroke-dasharray="3 3" stroke-width="1.2"><path d="M60 56 l30 34"></path><path d="M160 56 l-30 34"></path><path d="M110 160 v-24"></path></g>
+<g stroke="#AA85B1" stroke-dasharray="3 3" stroke-width="1.2"><path d="M60 56 l30 34"></path><path d="M160 56 l-30 34"></path><path d="M110 160 v-24"></path></g>
 <g fill="#948DA6" font-family="monospace" font-size="5.5"><text x="14" y="70">injeêÂ§êÂ£o de prompt</text><text x="140" y="70">injeêÂ§êÂ£o por ferramenta</text><text x="30" y="176">envenenamento</text><text x="30" y="184">de memêÂ³ria</text></g>
-<rect fill="#221f2e" height="28" rx="3" stroke="#7CE0C6" stroke-width="1.5" width="60" x="14" y="96"></rect><text fill="#7CE0C6" font-family="monospace" font-size="6" x="18" y="108">instruêÂ§êÂµes</text><text fill="#7CE0C6" font-family="monospace" font-size="6" x="18" y="118">permanentes</text>
-<path d="M74 110 h10" stroke="#7CE0C6" stroke-width="2"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="6" x="146" y="108">sêÂ³ daqui</text><text fill="#7CE0C6" font-family="monospace" font-size="6" x="146" y="118">vem ordem</text>
+<rect fill="#221f2e" height="28" rx="3" stroke="#6C67BD" stroke-width="1.5" width="60" x="14" y="96"></rect><text fill="#6C67BD" font-family="monospace" font-size="6" x="18" y="108">instruêÂ§êÂµes</text><text fill="#6C67BD" font-family="monospace" font-size="6" x="18" y="118">permanentes</text>
+<path d="M74 110 h10" stroke="#6C67BD" stroke-width="2"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="6" x="146" y="108">sêÂ³ daqui</text><text fill="#6C67BD" font-family="monospace" font-size="6" x="146" y="118">vem ordem</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a matriz de autonomia em quatro linhas, do mais livre ao mais travado: automêÂ¡tica (verde), condicional (verde com condiêÂ§êÂ£o), com limite (êÂ¢mbar, valor escrito) e humano obrigatêÂ³rio (cêÂ­rculo H). A cerca tracejada em volta êÂ© o guardrail: vale em todas as linhas." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="172" rx="6" stroke="#F2B45C" stroke-dasharray="4 3" stroke-width="1" width="200" x="10" y="14"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="6" x="16" y="26">cerca: "nunca cita preêÂ§o", vale em tudo</text>
+<rect height="172" rx="6" stroke="#AA85B1" stroke-dasharray="4 3" stroke-width="1" width="200" x="10" y="14"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="6" x="16" y="26">cerca: "nunca cita preêÂ§o", vale em tudo</text>
 <g fill="#ECE6D9" font-family="monospace" font-size="7">
-<rect fill="#221f2e" height="28" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="180" x="20" y="36"></rect><text fill="#7CE0C6" x="26" y="48">automêÂ¡tica</text><text fill="#948DA6" font-size="6" x="26" y="59">pesquisar êÂ· rascunho êÂ· documento interno</text>
-<rect height="28" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="180" x="20" y="70"></rect><text fill="#7CE0C6" x="26" y="82">condicional</text><text fill="#948DA6" font-size="6" x="26" y="93">publicar, sêÂ³ se rascunho aprovado</text>
-<rect height="28" rx="4" stroke="#F2B45C" stroke-width="1.2" width="180" x="20" y="104"></rect><text fill="#F2B45C" x="26" y="116">com limite</text><text fill="#948DA6" font-size="6" x="26" y="127">impulsionar atêÂ© R$ 200/semana</text>
+<rect fill="#221f2e" height="28" rx="4" stroke="#6C67BD" stroke-width="1.5" width="180" x="20" y="36"></rect><text fill="#6C67BD" x="26" y="48">automêÂ¡tica</text><text fill="#948DA6" font-size="6" x="26" y="59">pesquisar êÂ· rascunho êÂ· documento interno</text>
+<rect height="28" rx="4" stroke="#6C67BD" stroke-width="1.2" width="180" x="20" y="70"></rect><text fill="#6C67BD" x="26" y="82">condicional</text><text fill="#948DA6" font-size="6" x="26" y="93">publicar, sêÂ³ se rascunho aprovado</text>
+<rect height="28" rx="4" stroke="#AA85B1" stroke-width="1.2" width="180" x="20" y="104"></rect><text fill="#AA85B1" x="26" y="116">com limite</text><text fill="#948DA6" font-size="6" x="26" y="127">impulsionar atêÂ© R$ 200/semana</text>
 <rect height="28" rx="4" stroke="#948DA6" stroke-width="1.2" width="150" x="20" y="138"></rect><text x="26" y="150">humano obrigatêÂ³rio</text><text fill="#948DA6" font-size="6" x="26" y="161">apagar êÂ· reclamaêÂ§êÂ£o pêÂºblica êÂ· irreversêÂ­vel</text>
 </g>
 <circle cx="186" cy="152" r="10" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="8" x="182" y="156">H</text>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="20" y="180">nada irreversêÂ­vel sem uma pessoa apertar o botêÂ£o</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as duas peêÂ§as do dia ruim. O botêÂ£o de desligar (êÂ¢mbar) corta todas as tomadas de uma vez, em segundos. A seta de reversêÂ£o (verde) volta cada aêÂ§êÂ£o automêÂ¡tica ao estado anterior; uma aêÂ§êÂ£o sem seta de volta nêÂ£o pode ser automêÂ¡tica." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="70" rx="6" stroke="#F2B45C" stroke-width="1.5" width="44" x="14" y="30"></rect>
-<rect fill="#F2B45C" height="50" opacity=".9" rx="3" width="24" x="24" y="40"></rect><rect fill="#0E0D14" height="24" opacity=".5" rx="3" width="24" x="24" y="40"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="7" x="14" y="118">desligar</text><text fill="#948DA6" font-family="monospace" font-size="6" x="14" y="130">10 segundos</text>
-<g stroke="#F2B45C" stroke-width="1.2"><path d="M58 50 h40 M58 65 h40 M58 80 h40"></path></g>
+<rect height="70" rx="6" stroke="#AA85B1" stroke-width="1.5" width="44" x="14" y="30"></rect>
+<rect fill="#AA85B1" height="50" opacity=".9" rx="3" width="24" x="24" y="40"></rect><rect fill="#0E0D14" height="24" opacity=".5" rx="3" width="24" x="24" y="40"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="7" x="14" y="118">desligar</text><text fill="#948DA6" font-family="monospace" font-size="6" x="14" y="130">10 segundos</text>
+<g stroke="#AA85B1" stroke-width="1.2"><path d="M58 50 h40 M58 65 h40 M58 80 h40"></path></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5"><rect height="16" rx="3" stroke="#948DA6" stroke-width="1" width="40" x="98" y="42"></rect><text x="104" y="53">loja</text><rect height="16" rx="3" stroke="#948DA6" stroke-width="1" width="40" x="98" y="57"></rect><text x="104" y="68">transp.</text><rect height="16" rx="3" stroke="#948DA6" stroke-width="1" width="40" x="98" y="72"></rect><text x="104" y="83">e-mail</text></g>
 <path d="M150 40 h56" stroke="#2A2637" stroke-width="1"></path>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<text x="150" y="56">aviso enviado</text><path d="M150 60 h50" stroke="#7CE0C6" stroke-width="1.2"></path><path d="M154 57 l-4 3 4 3" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path><text fill="#7CE0C6" font-size="5.5" x="150" y="70">envia correêÂ§êÂ£o</text>
-<text x="150" y="88">etiqueta criada</text><path d="M150 92 h50" stroke="#7CE0C6" stroke-width="1.2"></path><path d="M154 89 l-4 3 4 3" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path><text fill="#7CE0C6" font-size="5.5" x="150" y="102">cancela em 24h</text>
-<text x="150" y="120">estorno</text><path d="M150 124 h50" stroke="#6C6580" stroke-dasharray="2 3" stroke-width="1.2"></path><text fill="#F2B45C" font-size="5.5" x="150" y="134">sem volta ê¢â â humano</text>
+<text x="150" y="56">aviso enviado</text><path d="M150 60 h50" stroke="#6C67BD" stroke-width="1.2"></path><path d="M154 57 l-4 3 4 3" fill="none" stroke="#6C67BD" stroke-width="1.2"></path><text fill="#6C67BD" font-size="5.5" x="150" y="70">envia correêÂ§êÂ£o</text>
+<text x="150" y="88">etiqueta criada</text><path d="M150 92 h50" stroke="#6C67BD" stroke-width="1.2"></path><path d="M154 89 l-4 3 4 3" fill="none" stroke="#6C67BD" stroke-width="1.2"></path><text fill="#6C67BD" font-size="5.5" x="150" y="102">cancela em 24h</text>
+<text x="150" y="120">estorno</text><path d="M150 124 h50" stroke="#6C6580" stroke-dasharray="2 3" stroke-width="1.2"></path><text fill="#AA85B1" font-size="5.5" x="150" y="134">sem volta ê¢â â humano</text>
 </g>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="160">automêÂ¡tica sêÂ³ se desfaz barato</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="176">o botêÂ£o êÂ© o que permite soltar a mêÂ£o</text>
@@ -1241,10 +1271,10 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <rect fill="#948DA6" height="22" rx="6" width="60" x="120" y="18"></rect><rect fill="#948DA6" height="14" rx="4" width="24" x="138" y="10"></rect>
 <g opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.4"><path d="M90 70 h60 M90 96 h70 M90 122 h56 M90 148 h66 M90 174 h50"></path></g>
 <g fill="#0E0D14" font-family="monospace" font-size="13" font-weight="bold" opacity=".75"><text x="176" y="75">86%</text><text x="176" y="101">1,3</text><text x="176" y="127">R$1</text><text x="176" y="153">2h</text><text x="176" y="179">72%</text></g>
-<path d="M90 70 h60 M90 96 h70" opacity=".0" stroke="#7CE0C6" stroke-linecap="round" stroke-width="2.4"></path>
-<circle cx="200" cy="200" r="20" stroke="#F2B45C" stroke-width="4" transform="rotate(-12 200 200)"></circle>
-<path d="M190 200 h20 M200 190 v20" opacity=".0" stroke="#F2B45C" stroke-linecap="round" stroke-width="3" transform="rotate(-12 200 200)"></path>
-<path d="M188 202 l8 7 l16 -18" fill="none" stroke="#F2B45C" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
+<path d="M90 70 h60 M90 96 h70" opacity=".0" stroke="#6C67BD" stroke-linecap="round" stroke-width="2.4"></path>
+<circle cx="200" cy="200" r="20" stroke="#AA85B1" stroke-width="4" transform="rotate(-12 200 200)"></circle>
+<path d="M190 200 h20 M200 190 v20" opacity=".0" stroke="#AA85B1" stroke-linecap="round" stroke-width="3" transform="rotate(-12 200 200)"></path>
+<path d="M188 202 l8 7 l16 -18" fill="none" stroke="#AA85B1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
 <path d="M40 200 q40 -30 20 -60" stroke="#948DA6" stroke-linecap="round" stroke-width="4"></path>
 </svg></div>
 </div></header>
@@ -1334,64 +1364,64 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <path d="M14 44 h192" stroke="#948DA6" stroke-width="1"></path>
 <g stroke="#2A2637" stroke-width="1"><path d="M14 66 h192 M14 88 h192 M14 110 h192 M14 132 h192 M14 154 h192"></path></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6">
-<text x="18" y="58">seg 09:12</text><text x="52" y="58">resposta #41</text><text x="110" y="58">base</text><text fill="#7CE0C6" x="160" y="58">aceito</text>
-<text x="18" y="80">seg 09:40</text><text x="52" y="80">resposta #42</text><text x="110" y="80">base</text><text fill="#7CE0C6" x="160" y="80">aceito</text>
-<text x="18" y="102">seg 10:05</text><text x="52" y="102">resposta #43</text><text fill="#F2B45C" x="110" y="102">nenhuma</text><text fill="#F2B45C" x="160" y="102">corrigido</text>
-<text x="18" y="124">seg 10:30</text><text x="52" y="124">resposta #44</text><text x="110" y="124">base</text><text fill="#7CE0C6" x="160" y="124">aceito</text>
+<text x="18" y="58">seg 09:12</text><text x="52" y="58">resposta #41</text><text x="110" y="58">base</text><text fill="#6C67BD" x="160" y="58">aceito</text>
+<text x="18" y="80">seg 09:40</text><text x="52" y="80">resposta #42</text><text x="110" y="80">base</text><text fill="#6C67BD" x="160" y="80">aceito</text>
+<text x="18" y="102">seg 10:05</text><text x="52" y="102">resposta #43</text><text fill="#AA85B1" x="110" y="102">nenhuma</text><text fill="#AA85B1" x="160" y="102">corrigido</text>
+<text x="18" y="124">seg 10:30</text><text x="52" y="124">resposta #44</text><text x="110" y="124">base</text><text fill="#6C67BD" x="160" y="124">aceito</text>
 <text x="18" y="146">seg 11:02</text><text x="52" y="146">reembolso #45</text><text x="110" y="146">base</text><text fill="#948DA6" x="160" y="146">escalado</text>
-<text x="18" y="168">seg 11:15</text><text x="52" y="168">resposta #46</text><text fill="#F2B45C" x="110" y="168">nenhuma</text><text fill="#6C6580" x="160" y="168">rejeitado</text>
+<text x="18" y="168">seg 11:15</text><text x="52" y="168">resposta #46</text><text fill="#AA85B1" x="110" y="168">nenhuma</text><text fill="#6C6580" x="160" y="168">rejeitado</text>
 </g>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="190">"fonte: nenhuma" = inventou ê¢â â linha nova na ficha</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o ciclo especificar, medir, melhorar. O gabarito (caixa êÂ¢mbar, os mesmos vinte casos) fica fixo no centro; cada volta do ciclo passa por ele. Os nêÂºmeros ao lado mostram a mediêÂ§êÂ£o antes (14/20) e depois (18/20) de uma mudanêÂ§a na ficha." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<circle cx="90" cy="100" r="58" stroke="#7CE0C6" stroke-dasharray="4 4" stroke-width="1.5"></circle>
-<rect fill="#221f2e" height="28" rx="4" stroke="#F2B45C" stroke-width="1.5" width="64" x="58" y="86"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="64" y="98">gabarito</text><text fill="#948DA6" font-family="monospace" font-size="6" x="64" y="109">20 casos fixos</text>
-<g fill="#7CE0C6" font-family="monospace" font-size="7">
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="64" x="58" y="28"></rect><text x="64" y="39">especificar</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="44" x="128" y="112"></rect><text x="136" y="123">medir</text>
-<rect fill="#0E0D14" height="16" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="56" x="24" y="150"></rect><text x="30" y="161">melhorar</text>
+<circle cx="90" cy="100" r="58" stroke="#6C67BD" stroke-dasharray="4 4" stroke-width="1.5"></circle>
+<rect fill="#221f2e" height="28" rx="4" stroke="#AA85B1" stroke-width="1.5" width="64" x="58" y="86"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="64" y="98">gabarito</text><text fill="#948DA6" font-family="monospace" font-size="6" x="64" y="109">20 casos fixos</text>
+<g fill="#6C67BD" font-family="monospace" font-size="7">
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="64" x="58" y="28"></rect><text x="64" y="39">especificar</text>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="44" x="128" y="112"></rect><text x="136" y="123">medir</text>
+<rect fill="#0E0D14" height="16" rx="3" stroke="#6C67BD" stroke-width="1.2" width="56" x="24" y="150"></rect><text x="30" y="161">melhorar</text>
 </g>
-<path d="M140 70 l6 -2 -2 6" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path>
-<g fill="#ECE6D9" font-family="monospace" font-size="7"><text x="170" y="60">antes</text><text fill="#948DA6" x="170" y="72">14 / 20</text><text x="170" y="150">depois</text><text fill="#7CE0C6" x="170" y="162">18 / 20</text></g>
-<path d="M184 80 v60" stroke="#7CE0C6" stroke-dasharray="2 2" stroke-width="1.2"></path><path d="M181 136 l3 4 3 -4" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path>
+<path d="M140 70 l6 -2 -2 6" fill="none" stroke="#6C67BD" stroke-width="1.2"></path>
+<g fill="#ECE6D9" font-family="monospace" font-size="7"><text x="170" y="60">antes</text><text fill="#948DA6" x="170" y="72">14 / 20</text><text x="170" y="150">depois</text><text fill="#6C67BD" x="170" y="162">18 / 20</text></g>
+<path d="M184 80 v60" stroke="#6C67BD" stroke-dasharray="2 2" stroke-width="1.2"></path><path d="M181 136 l3 4 3 -4" fill="none" stroke="#6C67BD" stroke-width="1.2"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="190">mesmos casos, senêÂ£o nêÂ£o êÂ© comparaêÂ§êÂ£o</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as cinco perguntas com nêÂºmero. Taxa de sucesso e aceitos sem correêÂ§êÂ£o sêÂ£o barras separadas de propêÂ³sito: um agente pode terminar quase tudo (barra alta) e ainda exigir correêÂ§êÂ£o em muito do que terminou (barra mais baixa). êâ° a distêÂ¢ncia entre as duas que diz se vocêÂª delegou." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<text x="14" y="34">taxa de sucesso</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="26"></rect><rect fill="#7CE0C6" height="10" rx="2" width="94" x="110" y="26"></rect><text fill="#7CE0C6" x="176" y="47">98%</text>
+<text x="14" y="34">taxa de sucesso</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="26"></rect><rect fill="#6C67BD" height="10" rx="2" width="94" x="110" y="26"></rect><text fill="#6C67BD" x="176" y="47">98%</text>
 <text x="14" y="66">tentativas</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="58"></rect><rect fill="#948DA6" height="10" rx="2" width="24" x="110" y="58"></rect><text fill="#948DA6" x="176" y="79">1,2</text>
 <text x="14" y="98">custo</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="90"></rect><rect fill="#948DA6" height="10" rx="2" width="36" x="110" y="90"></rect><text fill="#948DA6" x="160" y="111">R$ 90/sem</text>
 <text x="14" y="130">tempo</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="122"></rect><rect fill="#948DA6" height="10" rx="2" width="30" x="110" y="122"></rect><text fill="#948DA6" x="170" y="143">25 min</text>
-<text x="14" y="162">aceitos s/ correêÂ§êÂ£o</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="154"></rect><rect fill="#7CE0C6" height="10" rx="2" width="84" x="110" y="154"></rect><text fill="#7CE0C6" x="176" y="175">88%</text>
+<text x="14" y="162">aceitos s/ correêÂ§êÂ£o</text><rect height="10" rx="2" stroke="#948DA6" stroke-width="1" width="96" x="110" y="154"></rect><rect fill="#6C67BD" height="10" rx="2" width="84" x="110" y="154"></rect><text fill="#6C67BD" x="176" y="175">88%</text>
 </g>
-<path d="M204 36 v118" stroke="#F2B45C" stroke-dasharray="2 2" stroke-width="1"></path><path d="M194 36 v118" stroke="#F2B45C" stroke-dasharray="2 2" stroke-width="1"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="14" y="192">a distêÂ¢ncia entre as duas barras verdes êÂ© a correêÂ§êÂ£o</text>
+<path d="M204 36 v118" stroke="#AA85B1" stroke-dasharray="2 2" stroke-width="1"></path><path d="M194 36 v118" stroke="#AA85B1" stroke-dasharray="2 2" stroke-width="1"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="14" y="192">a distêÂ¢ncia entre as duas barras verdes êÂ© a correêÂ§êÂ£o</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a amostra com trêÂªs perguntas. Cada resultado sorteado passa por 'responde?', 'respeita a ficha?', 'fonte certa?'. TrêÂªs sim êÂ© aceito (verde); um nêÂ£o barato êÂ© corrigido (êÂ¢mbar); um nêÂ£o que exige refazer êÂ© rejeitado, e cada rejeitado gera uma linha de melhoria." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <g fill="#948DA6" font-family="monospace" font-size="6"><text x="60" y="22">responde?</text><text x="106" y="22">ficha?</text><text x="146" y="22">fonte?</text><text x="182" y="22">nota</text></g>
 <path d="M14 28 h192" stroke="#948DA6" stroke-width="1"></path>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<text x="14" y="44">#03</text><text fill="#7CE0C6" x="68" y="44">sim</text><text fill="#7CE0C6" x="112" y="44">sim</text><text fill="#7CE0C6" x="152" y="44">sim</text><rect fill="#7CE0C6" height="12" rx="2" width="30" x="176" y="35"></rect><text fill="#0E0D14" x="179" y="44">aceito</text>
-<text x="14" y="64">#11</text><text fill="#7CE0C6" x="68" y="64">sim</text><text fill="#F2B45C" x="112" y="64">nêÂ£o</text><text fill="#7CE0C6" x="152" y="64">sim</text><rect height="12" rx="2" stroke="#F2B45C" stroke-width="1" width="30" x="176" y="55"></rect><text fill="#F2B45C" x="178" y="64">corrig.</text>
-<text x="14" y="84">#19</text><text fill="#7CE0C6" x="68" y="84">sim</text><text fill="#7CE0C6" x="112" y="84">sim</text><text fill="#7CE0C6" x="152" y="84">sim</text><rect fill="#7CE0C6" height="12" rx="2" width="30" x="176" y="75"></rect><text fill="#0E0D14" x="179" y="84">aceito</text>
-<text x="14" y="104">#27</text><text fill="#7CE0C6" x="68" y="104">sim</text><text fill="#7CE0C6" x="112" y="104">sim</text><text fill="#6C6580" x="152" y="104">nêÂ£o</text><rect height="12" rx="2" stroke="#6C6580" stroke-width="1" width="30" x="176" y="95"></rect><text fill="#6C6580" x="178" y="104">rejeit.</text>
-<text x="14" y="124">#34</text><text fill="#7CE0C6" x="68" y="124">sim</text><text fill="#7CE0C6" x="112" y="124">sim</text><text fill="#7CE0C6" x="152" y="124">sim</text><rect fill="#7CE0C6" height="12" rx="2" width="30" x="176" y="115"></rect><text fill="#0E0D14" x="179" y="124">aceito</text>
+<text x="14" y="44">#03</text><text fill="#6C67BD" x="68" y="44">sim</text><text fill="#6C67BD" x="112" y="44">sim</text><text fill="#6C67BD" x="152" y="44">sim</text><rect fill="#6C67BD" height="12" rx="2" width="30" x="176" y="35"></rect><text fill="#0E0D14" x="179" y="44">aceito</text>
+<text x="14" y="64">#11</text><text fill="#6C67BD" x="68" y="64">sim</text><text fill="#AA85B1" x="112" y="64">nêÂ£o</text><text fill="#6C67BD" x="152" y="64">sim</text><rect height="12" rx="2" stroke="#AA85B1" stroke-width="1" width="30" x="176" y="55"></rect><text fill="#AA85B1" x="178" y="64">corrig.</text>
+<text x="14" y="84">#19</text><text fill="#6C67BD" x="68" y="84">sim</text><text fill="#6C67BD" x="112" y="84">sim</text><text fill="#6C67BD" x="152" y="84">sim</text><rect fill="#6C67BD" height="12" rx="2" width="30" x="176" y="75"></rect><text fill="#0E0D14" x="179" y="84">aceito</text>
+<text x="14" y="104">#27</text><text fill="#6C67BD" x="68" y="104">sim</text><text fill="#6C67BD" x="112" y="104">sim</text><text fill="#6C6580" x="152" y="104">nêÂ£o</text><rect height="12" rx="2" stroke="#6C6580" stroke-width="1" width="30" x="176" y="95"></rect><text fill="#6C6580" x="178" y="104">rejeit.</text>
+<text x="14" y="124">#34</text><text fill="#6C67BD" x="68" y="124">sim</text><text fill="#6C67BD" x="112" y="124">sim</text><text fill="#6C67BD" x="152" y="124">sim</text><rect fill="#6C67BD" height="12" rx="2" width="30" x="176" y="115"></rect><text fill="#0E0D14" x="179" y="124">aceito</text>
 </g>
 <path d="M14 136 h192" stroke="#2A2637" stroke-width="1"></path>
 <text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="14" y="152">15 sorteados: 12 aceitos êÂ· 2 corrigidos êÂ· 1 rejeitado</text>
-<path d="M190 108 q10 20 -10 40" fill="none" stroke="#F2B45C" stroke-dasharray="2 2" stroke-width="1"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="60" y="172">#27: completou lacuna em vez de perguntar</text>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="60" y="184">ê¢â â linha nova na ficha</text>
+<path d="M190 108 q10 20 -10 40" fill="none" stroke="#AA85B1" stroke-dasharray="2 2" stroke-width="1"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="60" y="172">#27: completou lacuna em vez de perguntar</text>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="60" y="184">ê¢â â linha nova na ficha</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a decisêÂ£o da ficha, por aêÂ§êÂ£o da matriz. Aceitos acima de 90% por duas semanas e reversêÂ£o barata: a aêÂ§êÂ£o sobe (verde, ampliar). Abaixo disso: mantêÂ©m. Um rejeitado com consequêÂªncia externa: desce na hora (êÂ¢mbar, reduzir). A seta decide pela amostra, nunca pelo êÂºltimo caso." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<text x="14" y="40">aviso "a caminho"</text><text fill="#7CE0C6" x="14" y="50">91% êÂ· 2 sem êÂ· reversêÂ£o ok</text>
-<rect fill="#221f2e" height="24" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="66" x="140" y="30"></rect><text fill="#7CE0C6" x="146" y="45">ê¢â â ampliar</text>
+<text x="14" y="40">aviso "a caminho"</text><text fill="#6C67BD" x="14" y="50">91% êÂ· 2 sem êÂ· reversêÂ£o ok</text>
+<rect fill="#221f2e" height="24" rx="4" stroke="#6C67BD" stroke-width="1.5" width="66" x="140" y="30"></rect><text fill="#6C67BD" x="146" y="45">ê¢â â ampliar</text>
 <text x="14" y="86">resposta reembolso</text><text fill="#948DA6" x="14" y="96">70% aceitos</text>
 <rect height="24" rx="4" stroke="#948DA6" stroke-width="1.5" width="66" x="140" y="76"></rect><text x="146" y="91">= manter</text>
-<text x="14" y="132">prazo prometido</text><text fill="#F2B45C" x="14" y="142">1 rejeitado, cliente viu</text>
-<rect height="24" rx="4" stroke="#F2B45C" stroke-width="1.5" width="66" x="140" y="122"></rect><text fill="#F2B45C" x="146" y="137">ê¢â â reduzir</text>
+<text x="14" y="132">prazo prometido</text><text fill="#AA85B1" x="14" y="142">1 rejeitado, cliente viu</text>
+<rect height="24" rx="4" stroke="#AA85B1" stroke-width="1.5" width="66" x="140" y="122"></rect><text fill="#AA85B1" x="146" y="137">ê¢â â reduzir</text>
 </g>
 <path d="M14 60 h192 M14 106 h192" stroke="#2A2637" stroke-width="1"></path>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="172">uma aêÂ§êÂ£o por vez êÂ· a amostra fala,</text>
@@ -1461,12 +1491,12 @@ Ao terminar, atualize o registro de progresso neste formato: data êÂ· feito
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <circle cx="150" cy="170" fill="#ECE6D9" opacity=".9" r="22"></circle>
 <path d="M118 236 q0 -40 32 -40 q32 0 32 40" fill="#ECE6D9" opacity=".9"></path>
-<path d="M176 200 l40 -60" stroke="#F2B45C" stroke-linecap="round" stroke-width="4"></path>
+<path d="M176 200 l40 -60" stroke="#AA85B1" stroke-linecap="round" stroke-width="4"></path>
 <path d="M124 200 l-30 -30" opacity=".7" stroke="#ECE6D9" stroke-linecap="round" stroke-width="6"></path>
 <g fill="#948DA6"><rect height="28" rx="3" transform="rotate(-8 48 74)" width="36" x="30" y="60"></rect><rect height="28" rx="3" transform="rotate(-4 104 54)" width="36" x="86" y="40"></rect><rect height="28" rx="3" width="36" x="142" y="32"></rect><rect height="28" rx="3" transform="rotate(4 216 54)" width="36" x="198" y="40"></rect><rect height="28" rx="3" transform="rotate(8 272 74)" width="36" x="254" y="60"></rect></g>
 <g stroke="#948DA6" stroke-linecap="round" stroke-width="3"><path d="M48 88 v40 M104 68 v50 M160 60 v56 M216 68 v50 M272 88 v40"></path></g>
 <g opacity=".5" stroke="#0E0D14" stroke-width="1.6"><path d="M36 70 h24 M36 76 h16" transform="rotate(-8 48 74)"></path><path d="M92 50 h24 M92 56 h16" transform="rotate(-4 104 54)"></path><path d="M148 42 h24 M148 48 h16"></path><path d="M204 50 h24 M204 56 h16" transform="rotate(4 216 54)"></path><path d="M260 70 h24 M260 76 h16" transform="rotate(8 272 74)"></path></g>
-<circle cx="160" cy="46" fill="#7CE0C6" r="4"></circle>
+<circle cx="160" cy="46" fill="#6C67BD" r="4"></circle>
 </svg></div>
 </div></header>
 <div class="layout">
@@ -1546,7 +1576,7 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
 <div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as dez trocas de competêÂªncia, lado a lado. êâ¬ esquerda, o executor (cinza): faz, sabe comandos, escreve pedidos, corrige na mêÂ£o. êâ¬ direita, o diretor (verde): delega, define objetivos, constrêÂ³i contexto, cria avaliaêÂ§êÂ£o. Nenhuma linha da direita exige programar." data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="20">executor</text><text fill="#7CE0C6" font-family="monospace" font-size="7" x="124" y="20">diretor</text>
+<text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="20">executor</text><text fill="#6C67BD" font-family="monospace" font-size="7" x="124" y="20">diretor</text>
 <path d="M110 12 v176" stroke="#2A2637" stroke-width="1"></path>
 <g fill="#948DA6" font-family="monospace" font-size="6.2">
 <text x="14" y="38">executar</text><text x="14" y="54">saber comandos</text><text x="14" y="70">escrever pedido</text><text x="14" y="86">fazer tarefa</text><text x="14" y="102">corrigir na mêÂ£o</text><text x="14" y="118">controlar pessoas</text><text x="14" y="134">produzir tudo</text><text x="14" y="150">conhecer ferramenta</text><text x="14" y="166">seguir processo</text><text x="14" y="182">trabalhar sêÂ³</text>
@@ -1554,19 +1584,19 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <g fill="#ECE6D9" font-family="monospace" font-size="6.2">
 <text x="124" y="38">delegar</text><text x="124" y="54">definir objetivos</text><text x="124" y="70">construir contexto</text><text x="124" y="86">definir resultado</text><text x="124" y="102">criar avaliaêÂ§êÂ£o</text><text x="124" y="118">orquestrar</text><text x="124" y="134">revisar c/ critêÂ©rio</text><text x="124" y="150">escolher ferramentas</text><text x="124" y="166">redesenhar processo</text><text x="124" y="182">trabalhar c/ agentes</text>
 </g>
-<g fill="none" stroke="#7CE0C6" stroke-width="1"><path d="M100 36 h14 M100 52 h14 M100 68 h14 M100 84 h14 M100 100 h14 M100 116 h14 M100 132 h14 M100 148 h14 M100 164 h14 M100 180 h14"></path><path d="M112 34 l3 2 -3 2 M112 50 l3 2 -3 2 M112 66 l3 2 -3 2 M112 82 l3 2 -3 2 M112 98 l3 2 -3 2 M112 114 l3 2 -3 2 M112 130 l3 2 -3 2 M112 146 l3 2 -3 2 M112 162 l3 2 -3 2 M112 178 l3 2 -3 2"></path></g>
+<g fill="none" stroke="#6C67BD" stroke-width="1"><path d="M100 36 h14 M100 52 h14 M100 68 h14 M100 84 h14 M100 100 h14 M100 116 h14 M100 132 h14 M100 148 h14 M100 164 h14 M100 180 h14"></path><path d="M112 34 l3 2 -3 2 M112 50 l3 2 -3 2 M112 66 l3 2 -3 2 M112 82 l3 2 -3 2 M112 98 l3 2 -3 2 M112 114 l3 2 -3 2 M112 130 l3 2 -3 2 M112 146 l3 2 -3 2 M112 162 l3 2 -3 2 M112 178 l3 2 -3 2"></path></g>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; intenêÂ§êÂ£o e contexto como as duas entradas do agente. A intenêÂ§êÂ£o (verde) êÂ© uma frase de resultado, nêÂ£o de atividade; o contexto (êÂ¢mbar) êÂ© sêÂ³ o que a responsabilidade precisa, o resto fica fora da mesa. Os dois erros comuns aparecem riscados: verbo de atividade, e 'dar tudo'." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect fill="#221f2e" height="44" rx="5" stroke="#7CE0C6" stroke-width="1.5" width="90" x="14" y="30"></rect>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="20" y="44">intenêÂ§êÂ£o</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="20" y="56">"clientes encontram</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="20" y="66">resposta no perfil"</text>
+<rect fill="#221f2e" height="44" rx="5" stroke="#6C67BD" stroke-width="1.5" width="90" x="14" y="30"></rect>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="20" y="44">intenêÂ§êÂ£o</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="20" y="56">"clientes encontram</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="20" y="66">resposta no perfil"</text>
 <rect height="30" rx="4" stroke="#6C6580" stroke-dasharray="3 3" stroke-width="1" width="90" x="14" y="84"></rect>
-<text fill="#6C6580" font-family="monospace" font-size="6" x="20" y="97">"produzir 3 posts"</text><text fill="#F2B45C" font-family="monospace" font-size="5.5" x="20" y="108">atividade, nêÂ£o resultado</text>
-<path d="M18 95 h80" stroke="#F2B45C" stroke-width="1"></path>
-<rect height="44" rx="5" stroke="#F2B45C" stroke-width="1.5" width="90" x="116" y="30"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="7" x="122" y="44">contexto</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="122" y="56">dêÂºvidas do atendimento</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="122" y="66">+ calendêÂ¡rio. sêÂ³ isso</text>
+<text fill="#6C6580" font-family="monospace" font-size="6" x="20" y="97">"produzir 3 posts"</text><text fill="#AA85B1" font-family="monospace" font-size="5.5" x="20" y="108">atividade, nêÂ£o resultado</text>
+<path d="M18 95 h80" stroke="#AA85B1" stroke-width="1"></path>
+<rect height="44" rx="5" stroke="#AA85B1" stroke-width="1.5" width="90" x="116" y="30"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="7" x="122" y="44">contexto</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="122" y="56">dêÂºvidas do atendimento</text><text fill="#ECE6D9" font-family="monospace" font-size="6" x="122" y="66">+ calendêÂ¡rio. sêÂ³ isso</text>
 <rect height="30" rx="4" stroke="#6C6580" stroke-dasharray="3 3" stroke-width="1" width="90" x="116" y="84"></rect>
-<text fill="#6C6580" font-family="monospace" font-size="6" x="122" y="97">"anexa tudo"</text><text fill="#F2B45C" font-family="monospace" font-size="5.5" x="122" y="108">mesa lotada</text>
-<path d="M120 95 h60" stroke="#F2B45C" stroke-width="1"></path>
+<text fill="#6C6580" font-family="monospace" font-size="6" x="122" y="97">"anexa tudo"</text><text fill="#AA85B1" font-family="monospace" font-size="5.5" x="122" y="108">mesa lotada</text>
+<path d="M120 95 h60" stroke="#AA85B1" stroke-width="1"></path>
 <path d="M59 114 v22 M161 114 v22" stroke="#948DA6" stroke-width="1.2"></path>
 <circle cx="110" cy="160" fill="#221f2e" r="20" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="7" x="94" y="164">agente</text>
 <path d="M59 136 q0 24 31 24 M161 136 q0 24 -31 24" fill="none" stroke="#948DA6" stroke-width="1.2"></path>
@@ -1576,16 +1606,16 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <rect height="24" rx="4" stroke="#948DA6" stroke-width="1.5" width="100" x="60" y="14"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7.5" x="80" y="29">"a vaga"</text>
 <path d="M110 38 v12 M40 50 h140 M40 50 v10 M86 50 v10 M134 50 v10 M180 50 v10" stroke="#948DA6" stroke-width="1.2"></path>
 <g fill="#ECE6D9" font-family="monospace" font-size="6">
-<rect height="40" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="46" x="16" y="60"></rect><text x="20" y="73">atrair</text><text fill="#948DA6" x="20" y="84">resultado</text><text fill="#948DA6" x="20" y="94">prêÂ³prio</text>
-<rect height="40" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="46" x="64" y="60"></rect><text x="68" y="73">triar</text><text fill="#948DA6" x="68" y="84">resultado</text><text fill="#948DA6" x="68" y="94">prêÂ³prio</text>
-<rect height="40" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="46" x="112" y="60"></rect><text x="116" y="73">agendar</text><text fill="#948DA6" x="116" y="84">resultado</text><text fill="#948DA6" x="116" y="94">prêÂ³prio</text>
-<rect height="40" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="46" x="160" y="60"></rect><text x="164" y="73">retorno</text><text fill="#948DA6" x="164" y="84">resultado</text><text fill="#948DA6" x="164" y="94">prêÂ³prio</text>
+<rect height="40" rx="4" stroke="#6C67BD" stroke-width="1.2" width="46" x="16" y="60"></rect><text x="20" y="73">atrair</text><text fill="#948DA6" x="20" y="84">resultado</text><text fill="#948DA6" x="20" y="94">prêÂ³prio</text>
+<rect height="40" rx="4" stroke="#6C67BD" stroke-width="1.2" width="46" x="64" y="60"></rect><text x="68" y="73">triar</text><text fill="#948DA6" x="68" y="84">resultado</text><text fill="#948DA6" x="68" y="94">prêÂ³prio</text>
+<rect height="40" rx="4" stroke="#6C67BD" stroke-width="1.2" width="46" x="112" y="60"></rect><text x="116" y="73">agendar</text><text fill="#948DA6" x="116" y="84">resultado</text><text fill="#948DA6" x="116" y="94">prêÂ³prio</text>
+<rect height="40" rx="4" stroke="#6C67BD" stroke-width="1.2" width="46" x="160" y="60"></rect><text x="164" y="73">retorno</text><text fill="#948DA6" x="164" y="84">resultado</text><text fill="#948DA6" x="164" y="94">prêÂ³prio</text>
 </g>
 <g font-family="monospace" font-size="7.5">
 <rect fill="#221f2e" height="16" rx="3" stroke="#ECE6D9" stroke-width="1" width="30" x="24" y="112"></rect><text fill="#ECE6D9" x="28" y="123">H+A</text>
-<rect fill="#221f2e" height="16" rx="3" stroke="#7CE0C6" stroke-width="1" width="22" x="76" y="112"></rect><text fill="#7CE0C6" x="83" y="123">A</text>
-<rect fill="#221f2e" height="16" rx="3" stroke="#7CE0C6" stroke-width="1" width="22" x="124" y="112"></rect><text fill="#7CE0C6" x="131" y="123">A</text>
-<rect fill="#221f2e" height="16" rx="3" stroke="#F2B45C" stroke-width="1" width="30" x="168" y="112"></rect><text fill="#F2B45C" x="172" y="123">A+ok</text>
+<rect fill="#221f2e" height="16" rx="3" stroke="#6C67BD" stroke-width="1" width="22" x="76" y="112"></rect><text fill="#6C67BD" x="83" y="123">A</text>
+<rect fill="#221f2e" height="16" rx="3" stroke="#6C67BD" stroke-width="1" width="22" x="124" y="112"></rect><text fill="#6C67BD" x="131" y="123">A</text>
+<rect fill="#221f2e" height="16" rx="3" stroke="#AA85B1" stroke-width="1" width="30" x="168" y="112"></rect><text fill="#AA85B1" x="172" y="123">A+ok</text>
 </g>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="14" y="160">rêÂ©gua 1: cada êÂ¡rea se avalia sozinha?</text>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="14" y="174">rêÂ©gua 2: quem recebe comeêÂ§a sem perguntar?</text>
@@ -1594,31 +1624,31 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="20">revisa reescrevendo</text>
 <rect height="60" rx="4" stroke="#948DA6" stroke-width="1.2" width="86" x="14" y="28"></rect>
 <g opacity=".6" stroke="#ECE6D9" stroke-width="1"><path d="M22 40 h60 M22 50 h70 M22 60 h50 M22 70 h66 M22 80 h44"></path></g>
-<g stroke="#F2B45C" stroke-width="1.2"><path d="M22 41 h30 M52 51 h40 M22 71 h50"></path></g>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="14" y="104">40 min êÂ· 10 respostas</text>
+<g stroke="#AA85B1" stroke-width="1.2"><path d="M22 41 h30 M52 51 h40 M22 71 h50"></path></g>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="14" y="104">40 min êÂ· 10 respostas</text>
 <path d="M110 12 v176" stroke="#2A2637" stroke-width="1"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="120" y="20">revisa perguntando</text>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="120" y="20">revisa perguntando</text>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<text x="120" y="40">responde?</text><text fill="#7CE0C6" x="184" y="40">sim</text>
-<text x="120" y="54">ficha?</text><text fill="#7CE0C6" x="184" y="54">sim</text>
-<text x="120" y="68">fonte?</text><text fill="#7CE0C6" x="184" y="68">sim</text>
+<text x="120" y="40">responde?</text><text fill="#6C67BD" x="184" y="40">sim</text>
+<text x="120" y="54">ficha?</text><text fill="#6C67BD" x="184" y="54">sim</text>
+<text x="120" y="68">fonte?</text><text fill="#6C67BD" x="184" y="68">sim</text>
 </g>
-<rect fill="#7CE0C6" height="16" rx="3" width="86" x="120" y="76"></rect><text fill="#0E0D14" font-family="monospace" font-size="6.5" x="126" y="87">aprovado, sem tocar</text>
-<rect height="16" rx="3" stroke="#F2B45C" stroke-width="1" width="86" x="120" y="98"></rect><text fill="#F2B45C" font-family="monospace" font-size="6" x="124" y="109">devolvido: falhou em 2</text>
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="120" y="130">12 min êÂ· 10 respostas</text>
+<rect fill="#6C67BD" height="16" rx="3" width="86" x="120" y="76"></rect><text fill="#0E0D14" font-family="monospace" font-size="6.5" x="126" y="87">aprovado, sem tocar</text>
+<rect height="16" rx="3" stroke="#AA85B1" stroke-width="1" width="86" x="120" y="98"></rect><text fill="#AA85B1" font-family="monospace" font-size="6" x="124" y="109">devolvido: falhou em 2</text>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="120" y="130">12 min êÂ· 10 respostas</text>
 <text fill="#948DA6" font-family="monospace" font-size="6.5" x="120" y="142">8 aprovadas êÂ· 2 devolvidas</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="176">o que falhou vai para a ficha, nêÂ£o para a caneta</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; as oito competêÂªncias fechando um ciclo: intenêÂ§êÂ£o e contexto entram, decomposiêÂ§êÂ£o e delegaêÂ§êÂ£o distribuem, julgamento e verificaêÂ§êÂ£o avaliam, feedback e gestêÂ£o de risco corrigem o sistema e decidem o prêÂ³ximo passo. A seta de feedback volta para a ficha (êÂ¢mbar), nunca para a entrega." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <g fill="#ECE6D9" font-family="monospace" font-size="6.2">
-<rect height="26" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="88" x="14" y="20"></rect><text x="20" y="31">1 intenêÂ§êÂ£o</text><text x="20" y="41">2 contexto</text>
-<rect height="26" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="88" x="118" y="20"></rect><text x="124" y="31">3 decomposiêÂ§êÂ£o</text><text x="124" y="41">4 delegaêÂ§êÂ£o</text>
-<rect height="26" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="88" x="118" y="100"></rect><text x="124" y="111">5 julgamento</text><text x="124" y="121">6 verificaêÂ§êÂ£o</text>
-<rect height="26" rx="4" stroke="#F2B45C" stroke-width="1.2" width="88" x="14" y="100"></rect><text x="20" y="111">7 feedback</text><text x="20" y="121">8 gestêÂ£o de risco</text>
+<rect height="26" rx="4" stroke="#6C67BD" stroke-width="1.2" width="88" x="14" y="20"></rect><text x="20" y="31">1 intenêÂ§êÂ£o</text><text x="20" y="41">2 contexto</text>
+<rect height="26" rx="4" stroke="#6C67BD" stroke-width="1.2" width="88" x="118" y="20"></rect><text x="124" y="31">3 decomposiêÂ§êÂ£o</text><text x="124" y="41">4 delegaêÂ§êÂ£o</text>
+<rect height="26" rx="4" stroke="#6C67BD" stroke-width="1.2" width="88" x="118" y="100"></rect><text x="124" y="111">5 julgamento</text><text x="124" y="121">6 verificaêÂ§êÂ£o</text>
+<rect height="26" rx="4" stroke="#AA85B1" stroke-width="1.2" width="88" x="14" y="100"></rect><text x="20" y="111">7 feedback</text><text x="20" y="121">8 gestêÂ£o de risco</text>
 </g>
-<g fill="none" stroke="#7CE0C6" stroke-width="1.2"><path d="M102 33 h16"></path><path d="M114 30 l4 3 -4 3"></path><path d="M162 46 v54"></path><path d="M159 96 l3 4 3 -4"></path><path d="M118 113 h-16"></path><path d="M106 110 l-4 3 4 3"></path></g>
-<path d="M58 100 v-54" fill="none" stroke="#F2B45C" stroke-width="1.2"></path><path d="M55 50 l3 -4 3 4" fill="none" stroke="#F2B45C" stroke-width="1.2"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="6" x="62" y="76">volta êÂ  ficha</text>
+<g fill="none" stroke="#6C67BD" stroke-width="1.2"><path d="M102 33 h16"></path><path d="M114 30 l4 3 -4 3"></path><path d="M162 46 v54"></path><path d="M159 96 l3 4 3 -4"></path><path d="M118 113 h-16"></path><path d="M106 110 l-4 3 4 3"></path></g>
+<path d="M58 100 v-54" fill="none" stroke="#AA85B1" stroke-width="1.2"></path><path d="M55 50 l3 -4 3 4" fill="none" stroke="#AA85B1" stroke-width="1.2"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="6" x="62" y="76">volta êÂ  ficha</text>
 <rect fill="#221f2e" height="22" rx="4" stroke="#ECE6D9" stroke-width="1.2" width="80" x="70" y="140"></rect><text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="76" y="154">manual: 8 linhas</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="30" y="188">nenhuma competêÂªncia êÂ© sobre tecnologia</text>
 </svg></div>
@@ -1688,11 +1718,11 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <rect fill="#ECE6D9" height="120" opacity=".18" rx="14" stroke="#948DA6" stroke-width="2.5" width="160" x="70" y="60"></rect>
 <g fill="#948DA6"><rect height="18" rx="5" width="30" x="104" y="34"></rect><rect height="18" rx="5" width="30" x="166" y="34"></rect><rect height="18" rx="5" width="30" x="104" y="188"></rect><rect height="18" rx="5" width="30" x="166" y="188"></rect><rect height="30" rx="5" width="18" x="40" y="106"></rect></g>
-<rect fill="#F2B45C" height="38" rx="6" width="22" x="242" y="102"></rect>
+<rect fill="#AA85B1" height="38" rx="6" width="22" x="242" y="102"></rect>
 <g fill="#ECE6D9" opacity=".9"><rect height="18" rx="2" transform="rotate(-6 119 83)" width="26" x="106" y="74"></rect><rect height="18" rx="2" transform="rotate(5 181 83)" width="26" x="168" y="74"></rect><rect height="18" rx="2" transform="rotate(4 119 157)" width="26" x="106" y="148"></rect><rect height="18" rx="2" transform="rotate(-5 181 157)" width="26" x="168" y="148"></rect></g>
-<g fill="none" stroke="#7CE0C6" stroke-linecap="round" stroke-width="2.5"><path d="M136 84 h28"></path><path d="M160 81 l5 3 -5 3"></path><path d="M181 96 v48"></path><path d="M178 140 l3 5 3 -5"></path><path d="M164 157 h-28"></path><path d="M140 154 l-5 3 5 3"></path></g>
-<path d="M200 120 h34" stroke="#F2B45C" stroke-linecap="round" stroke-width="2.5"></path><path d="M230 117 l5 3 -5 3" fill="none" stroke="#F2B45C" stroke-width="2.5"></path>
-<circle cx="86" cy="120" fill="#7CE0C6" r="5"></circle>
+<g fill="none" stroke="#6C67BD" stroke-linecap="round" stroke-width="2.5"><path d="M136 84 h28"></path><path d="M160 81 l5 3 -5 3"></path><path d="M181 96 v48"></path><path d="M178 140 l3 5 3 -5"></path><path d="M164 157 h-28"></path><path d="M140 154 l-5 3 5 3"></path></g>
+<path d="M200 120 h34" stroke="#AA85B1" stroke-linecap="round" stroke-width="2.5"></path><path d="M230 117 l5 3 -5 3" fill="none" stroke="#AA85B1" stroke-width="2.5"></path>
+<circle cx="86" cy="120" fill="#6C67BD" r="5"></circle>
 </svg></div>
 </div></header>
 <div class="layout">
@@ -1785,48 +1815,48 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <text fill="#948DA6" font-family="monospace" font-size="7" x="14" y="20">um agente</text>
 <circle cx="50" cy="70" r="22" stroke="#948DA6" stroke-width="1.5"></circle>
 <g fill="#ECE6D9" opacity=".6"><rect height="10" rx="1" width="16" x="36" y="58"></rect><rect height="10" rx="1" width="16" x="44" y="64"></rect><rect height="10" rx="1" width="16" x="40" y="72"></rect><rect height="10" rx="1" width="14" x="50" y="76"></rect></g>
-<rect fill="#F2B45C" height="12" rx="2" width="20" x="26" y="100"></rect><rect fill="#7CE0C6" height="12" rx="2" width="20" x="52" y="100"></rect>
-<text fill="#F2B45C" font-family="monospace" font-size="6" x="14" y="130">mesa lota êÂ· regras</text><text fill="#F2B45C" font-family="monospace" font-size="6" x="14" y="140">brigam êÂ· ninguêÂ©m confere</text>
+<rect fill="#AA85B1" height="12" rx="2" width="20" x="26" y="100"></rect><rect fill="#6C67BD" height="12" rx="2" width="20" x="52" y="100"></rect>
+<text fill="#AA85B1" font-family="monospace" font-size="6" x="14" y="130">mesa lota êÂ· regras</text><text fill="#AA85B1" font-family="monospace" font-size="6" x="14" y="140">brigam êÂ· ninguêÂ©m confere</text>
 <path d="M108 12 v176" stroke="#2A2637" stroke-width="1"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="7" x="118" y="20">equipe</text>
-<g fill="#221f2e" stroke="#7CE0C6" stroke-width="1.5"><circle cx="134" cy="60" r="12"></circle><circle cx="168" cy="60" r="12"></circle><circle cx="200" cy="60" r="12"></circle></g>
+<text fill="#6C67BD" font-family="monospace" font-size="7" x="118" y="20">equipe</text>
+<g fill="#221f2e" stroke="#6C67BD" stroke-width="1.5"><circle cx="134" cy="60" r="12"></circle><circle cx="168" cy="60" r="12"></circle><circle cx="200" cy="60" r="12"></circle></g>
 <g fill="#ECE6D9" opacity=".7"><rect height="7" rx="1" width="10" x="129" y="56"></rect><rect height="7" rx="1" width="10" x="163" y="56"></rect><rect height="7" rx="1" width="10" x="195" y="56"></rect></g>
-<g fill="#F2B45C"><rect height="7" rx="1" width="12" x="128" y="78"></rect></g><g fill="#7CE0C6"><rect height="7" rx="1" width="12" x="162" y="78"></rect></g><g fill="#948DA6"><rect height="7" rx="1" width="12" x="194" y="78"></rect></g>
+<g fill="#AA85B1"><rect height="7" rx="1" width="12" x="128" y="78"></rect></g><g fill="#6C67BD"><rect height="7" rx="1" width="12" x="162" y="78"></rect></g><g fill="#948DA6"><rect height="7" rx="1" width="12" x="194" y="78"></rect></g>
 <circle cx="168" cy="118" r="12" stroke="#ECE6D9" stroke-width="1.5"></circle><text fill="#ECE6D9" font-family="monospace" font-size="6" x="156" y="121">avalia</text>
 <g stroke="#948DA6" stroke-dasharray="2 2" stroke-width="1"><path d="M134 72 l26 36 M168 72 v34 M200 72 l-26 36"></path></g>
-<text fill="#7CE0C6" font-family="monospace" font-size="6" x="118" y="150">mesa e crachêÂ¡ prêÂ³prios,</text><text fill="#7CE0C6" font-family="monospace" font-size="6" x="118" y="160">quem faz nêÂ£o confere</text>
+<text fill="#6C67BD" font-family="monospace" font-size="6" x="118" y="150">mesa e crachêÂ¡ prêÂ³prios,</text><text fill="#6C67BD" font-family="monospace" font-size="6" x="118" y="160">quem faz nêÂ£o confere</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="184">êÂ© uma equipe de pessoas, sêÂ³ que escrita</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os papêÂ©is da equipe em cascata: o diretor recebe o objetivo e distribui; o pesquisador e o redator executam; o avaliador (separado, nêÂ£o escreve) confere e devolve ao redator o que falha; sêÂ³ o que passou chega ao humano (êÂ¢mbar), que decide. O que reprova volta uma casa, nunca sobe." data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
-<rect fill="#221f2e" height="20" rx="4" stroke="#7CE0C6" stroke-width="1.5" width="80" x="70" y="12"></rect><text x="82" y="25">diretor</text>
-<rect height="20" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="80" x="16" y="52"></rect><text x="24" y="65">pesquisador</text>
-<rect height="20" rx="4" stroke="#7CE0C6" stroke-width="1.2" width="80" x="124" y="52"></rect><text x="140" y="65">redator</text>
+<rect fill="#221f2e" height="20" rx="4" stroke="#6C67BD" stroke-width="1.5" width="80" x="70" y="12"></rect><text x="82" y="25">diretor</text>
+<rect height="20" rx="4" stroke="#6C67BD" stroke-width="1.2" width="80" x="16" y="52"></rect><text x="24" y="65">pesquisador</text>
+<rect height="20" rx="4" stroke="#6C67BD" stroke-width="1.2" width="80" x="124" y="52"></rect><text x="140" y="65">redator</text>
 <rect height="20" rx="4" stroke="#ECE6D9" stroke-width="1.2" width="80" x="70" y="96"></rect><text x="82" y="109">avaliador</text>
-<rect height="20" rx="4" stroke="#F2B45C" stroke-width="1.5" width="80" x="70" y="150"></rect><text fill="#F2B45C" x="84" y="163">humano</text>
+<rect height="20" rx="4" stroke="#AA85B1" stroke-width="1.5" width="80" x="70" y="150"></rect><text fill="#AA85B1" x="84" y="163">humano</text>
 </g>
-<g fill="none" stroke="#7CE0C6" stroke-width="1.2"><path d="M96 32 l-40 20 M124 32 l40 20"></path><path d="M96 72 l24 24 M164 72 l-24 24"></path></g>
-<path d="M110 116 v34" stroke="#7CE0C6" stroke-width="1.2"></path><path d="M107 146 l3 4 3 -4" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path>
-<text fill="#7CE0C6" font-family="monospace" font-size="6" x="116" y="136">sêÂ³ o que passou</text>
-<path d="M150 106 h30 v-34 h-6" fill="none" stroke="#F2B45C" stroke-width="1.2"></path><path d="M178 69 l-4 3 4 3" fill="none" stroke="#F2B45C" stroke-width="1.2"></path>
-<text fill="#F2B45C" font-family="monospace" font-size="5.5" x="156" y="90">reprovado volta</text>
+<g fill="none" stroke="#6C67BD" stroke-width="1.2"><path d="M96 32 l-40 20 M124 32 l40 20"></path><path d="M96 72 l24 24 M164 72 l-24 24"></path></g>
+<path d="M110 116 v34" stroke="#6C67BD" stroke-width="1.2"></path><path d="M107 146 l3 4 3 -4" fill="none" stroke="#6C67BD" stroke-width="1.2"></path>
+<text fill="#6C67BD" font-family="monospace" font-size="6" x="116" y="136">sêÂ³ o que passou</text>
+<path d="M150 106 h30 v-34 h-6" fill="none" stroke="#AA85B1" stroke-width="1.2"></path><path d="M178 69 l-4 3 4 3" fill="none" stroke="#AA85B1" stroke-width="1.2"></path>
+<text fill="#AA85B1" font-family="monospace" font-size="5.5" x="156" y="90">reprovado volta</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="188">o avaliador nêÂ£o escreve; o humano decide</text>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os trêÂªs mecanismos de passagem. Passagem (verde): A termina e entrega a B com o registro junto. Roteamento (êÂ¢mbar): a triagem lêÂª e encaminha por regra a um de trêÂªs especialistas, sem responder. Agente como ferramenta: A chama B e recebe a resposta, como faria com uma planilha." data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<text fill="#7CE0C6" font-family="monospace" font-size="6.5" x="14" y="18">passagem</text>
-<rect height="18" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="30" x="14" y="24"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="24" y="36">A</text>
-<path d="M44 33 h40" stroke="#7CE0C6" stroke-width="1.5"></path><path d="M80 30 l4 3 -4 3" fill="none" stroke="#7CE0C6" stroke-width="1.5"></path>
-<rect fill="#F2B45C" height="8" rx="1" width="24" x="52" y="20"></rect><text fill="#0E0D14" font-family="monospace" font-size="4.5" x="54" y="26">registro</text>
-<rect height="18" rx="3" stroke="#7CE0C6" stroke-width="1.2" width="30" x="86" y="24"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="96" y="36">B</text>
-<text fill="#F2B45C" font-family="monospace" font-size="6.5" x="14" y="70">roteamento</text>
-<rect height="18" rx="3" stroke="#F2B45C" stroke-width="1.2" width="40" x="14" y="76"></rect><text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="18" y="88">triagem</text>
-<g fill="none" stroke="#F2B45C" stroke-width="1.2"><path d="M54 85 h20 v-16 h12 M74 85 h12 M74 85 v16 h12"></path></g>
+<text fill="#6C67BD" font-family="monospace" font-size="6.5" x="14" y="18">passagem</text>
+<rect height="18" rx="3" stroke="#6C67BD" stroke-width="1.2" width="30" x="14" y="24"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="24" y="36">A</text>
+<path d="M44 33 h40" stroke="#6C67BD" stroke-width="1.5"></path><path d="M80 30 l4 3 -4 3" fill="none" stroke="#6C67BD" stroke-width="1.5"></path>
+<rect fill="#AA85B1" height="8" rx="1" width="24" x="52" y="20"></rect><text fill="#0E0D14" font-family="monospace" font-size="4.5" x="54" y="26">registro</text>
+<rect height="18" rx="3" stroke="#6C67BD" stroke-width="1.2" width="30" x="86" y="24"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="96" y="36">B</text>
+<text fill="#AA85B1" font-family="monospace" font-size="6.5" x="14" y="70">roteamento</text>
+<rect height="18" rx="3" stroke="#AA85B1" stroke-width="1.2" width="40" x="14" y="76"></rect><text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="18" y="88">triagem</text>
+<g fill="none" stroke="#AA85B1" stroke-width="1.2"><path d="M54 85 h20 v-16 h12 M74 85 h12 M74 85 v16 h12"></path></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6"><rect height="14" rx="2" stroke="#948DA6" stroke-width="1" width="50" x="88" y="62"></rect><text x="92" y="72">reembolso</text><rect height="14" rx="2" stroke="#948DA6" stroke-width="1" width="50" x="88" y="78"></rect><text x="92" y="88">têÂ©cnico</text><rect height="14" rx="2" stroke="#948DA6" stroke-width="1" width="50" x="88" y="94"></rect><text x="92" y="104">tom</text></g>
 <text fill="#948DA6" font-family="monospace" font-size="5.5" x="146" y="88">por regra,</text><text fill="#948DA6" font-family="monospace" font-size="5.5" x="146" y="97">sem responder</text>
 <text fill="#ECE6D9" font-family="monospace" font-size="6.5" x="14" y="130">agente como ferramenta</text>
 <rect height="18" rx="3" stroke="#ECE6D9" stroke-width="1.2" width="30" x="14" y="136"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="24" y="148">A</text>
-<path d="M44 141 h40" stroke="#7CE0C6" stroke-width="1.2"></path><path d="M80 138 l4 3 -4 3" fill="none" stroke="#7CE0C6" stroke-width="1.2"></path>
-<path d="M84 150 h-40" stroke="#F2B45C" stroke-width="1.2"></path><path d="M48 147 l-4 3 4 3" fill="none" stroke="#F2B45C" stroke-width="1.2"></path>
+<path d="M44 141 h40" stroke="#6C67BD" stroke-width="1.2"></path><path d="M80 138 l4 3 -4 3" fill="none" stroke="#6C67BD" stroke-width="1.2"></path>
+<path d="M84 150 h-40" stroke="#AA85B1" stroke-width="1.2"></path><path d="M48 147 l-4 3 4 3" fill="none" stroke="#AA85B1" stroke-width="1.2"></path>
 <rect height="18" rx="3" stroke="#948DA6" stroke-width="1.2" width="30" x="86" y="136"></rect><text fill="#ECE6D9" font-family="monospace" font-size="7" x="96" y="148">B</text>
 <text fill="#948DA6" font-family="monospace" font-size="5.5" x="122" y="148">pede e recebe</text>
 <text fill="#6C6580" font-family="monospace" font-size="7" x="14" y="184">toda passagem leva o registro junto</text>
@@ -1834,28 +1864,28 @@ Comece apresentando os cinco agentes e me perguntando o objetivo de cada um.</pr
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; duas ligaêÂ§êÂµes diferentes. MCP (verde): cada agente com as suas ferramentas e dados, pela tomada padrêÂ£o. A2A (êÂ¢mbar): agentes conversando entre si, passando tarefa e resultado. No centro, o quadro de avisos: contexto e memêÂ³ria compartilhados que todos leem e o diretor escreve." data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect fill="#221f2e" height="34" rx="4" stroke="#ECE6D9" stroke-width="1.2" width="80" x="70" y="84"></rect>
 <text fill="#ECE6D9" font-family="monospace" font-size="6" x="76" y="97">quadro de avisos</text><text fill="#948DA6" font-family="monospace" font-size="5.5" x="76" y="108">regras êÂ· registro da equipe</text>
-<g fill="#221f2e" stroke="#7CE0C6" stroke-width="1.5"><circle cx="40" cy="40" r="14"></circle><circle cx="180" cy="40" r="14"></circle><circle cx="40" cy="160" r="14"></circle><circle cx="180" cy="160" r="14"></circle></g>
+<g fill="#221f2e" stroke="#6C67BD" stroke-width="1.5"><circle cx="40" cy="40" r="14"></circle><circle cx="180" cy="40" r="14"></circle><circle cx="40" cy="160" r="14"></circle><circle cx="180" cy="160" r="14"></circle></g>
 <g fill="#ECE6D9" font-family="monospace" font-size="6"><text x="28" y="43">pedidos</text><text x="164" y="43">pêÂ³s-vd</text><text x="26" y="163">cadastro</text><text x="166" y="163">avalia</text></g>
-<g fill="none" stroke="#F2B45C" stroke-width="1.2"><path d="M54 40 h112"></path><path d="M162 37 l4 3 -4 3"></path><path d="M180 54 v92"></path><path d="M177 142 l3 4 3 -4"></path><path d="M166 160 h-112"></path><path d="M58 157 l-4 3 4 3"></path></g>
-<text fill="#F2B45C" font-family="monospace" font-size="6" x="96" y="34">A2A: agente ê¢â â agente</text>
-<g stroke="#7CE0C6" stroke-width="1.2"><path d="M26 40 h-12 M26 160 h-12 M194 40 h12 M194 160 h12"></path></g>
-<g fill="#7CE0C6" font-family="monospace" font-size="5.5"><text x="2" y="30">loja</text><text x="2" y="150">loja</text><text x="204" y="30">e-mail</text><text x="204" y="150">base</text></g>
-<text fill="#7CE0C6" font-family="monospace" font-size="6" x="60" y="140">MCP: agente ê¢â â ferramenta</text>
+<g fill="none" stroke="#AA85B1" stroke-width="1.2"><path d="M54 40 h112"></path><path d="M162 37 l4 3 -4 3"></path><path d="M180 54 v92"></path><path d="M177 142 l3 4 3 -4"></path><path d="M166 160 h-112"></path><path d="M58 157 l-4 3 4 3"></path></g>
+<text fill="#AA85B1" font-family="monospace" font-size="6" x="96" y="34">A2A: agente ê¢â â agente</text>
+<g stroke="#6C67BD" stroke-width="1.2"><path d="M26 40 h-12 M26 160 h-12 M194 40 h12 M194 160 h12"></path></g>
+<g fill="#6C67BD" font-family="monospace" font-size="5.5"><text x="2" y="30">loja</text><text x="2" y="150">loja</text><text x="204" y="30">e-mail</text><text x="204" y="150">base</text></g>
+<text fill="#6C67BD" font-family="monospace" font-size="6" x="60" y="140">MCP: agente ê¢â â ferramenta</text>
 <g stroke="#948DA6" stroke-dasharray="2 2" stroke-width="1"><path d="M50 50 l24 34 M170 50 l-24 34 M50 150 l24 -32 M170 150 l-24 -32"></path></g>
 </svg></div>
 <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o movimento inteiro do curso, numa linha: pedido, contexto, agente, responsabilidade, equipe de agentes, organizaêÂ§êÂ£o agêÂªntica. VocêÂª percorreu os cinco primeiros (verde). O sexto (tracejado) êÂ© o ano que vem. Embaixo, os trêÂªs cuidados que mudam com a equipe: registro, custo e governanêÂ§a por agente." data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <path d="M14 50 h192" stroke="#948DA6" stroke-width="1"></path>
-<g fill="#7CE0C6"><circle cx="20" cy="50" r="4"></circle><circle cx="56" cy="50" r="4"></circle><circle cx="92" cy="50" r="4"></circle><circle cx="128" cy="50" r="4"></circle><circle cx="164" cy="50" r="4"></circle></g>
+<g fill="#6C67BD"><circle cx="20" cy="50" r="4"></circle><circle cx="56" cy="50" r="4"></circle><circle cx="92" cy="50" r="4"></circle><circle cx="128" cy="50" r="4"></circle><circle cx="164" cy="50" r="4"></circle></g>
 <circle cx="200" cy="50" r="4" stroke="#948DA6" stroke-dasharray="2 2" stroke-width="1.2"></circle>
 <g fill="#ECE6D9" font-family="monospace" font-size="5.5"><text x="8" y="66">pedido</text><text x="40" y="66">contexto</text><text x="80" y="66">agente</text><text x="106" y="66">responsab.</text><text x="152" y="66">equipe</text><text fill="#948DA6" x="182" y="66">organiz.</text></g>
 <g fill="#6C6580" font-family="monospace" font-size="5"><text x="12" y="38">aula 1</text><text x="48" y="38">aula 2</text><text x="84" y="38">aula 3</text><text x="120" y="38">aula 4</text><text x="156" y="38">aula 8</text><text x="186" y="38">+1 ano</text></g>
 <path d="M14 90 h192" stroke="#2A2637" stroke-width="1"></path>
 <g fill="#ECE6D9" font-family="monospace" font-size="6.5">
 <rect height="40" rx="4" stroke="#948DA6" stroke-width="1.2" width="58" x="14" y="100"></rect><text x="20" y="114">registro</text><text fill="#948DA6" font-size="5.5" x="20" y="126">da equipe +</text><text fill="#948DA6" font-size="5.5" x="20" y="135">por agente</text>
-<rect height="40" rx="4" stroke="#F2B45C" stroke-width="1.2" width="58" x="81" y="100"></rect><text fill="#F2B45C" x="87" y="114">custo</text><text fill="#948DA6" font-size="5.5" x="87" y="126">orêÂ§amento</text><text fill="#948DA6" font-size="5.5" x="87" y="135">escrito antes</text>
+<rect height="40" rx="4" stroke="#AA85B1" stroke-width="1.2" width="58" x="81" y="100"></rect><text fill="#AA85B1" x="87" y="114">custo</text><text fill="#948DA6" font-size="5.5" x="87" y="126">orêÂ§amento</text><text fill="#948DA6" font-size="5.5" x="87" y="135">escrito antes</text>
 <rect height="40" rx="4" stroke="#948DA6" stroke-width="1.2" width="58" x="148" y="100"></rect><text x="154" y="114">governanêÂ§a</text><text fill="#948DA6" font-size="5.5" x="154" y="126">matriz e ficha</text><text fill="#948DA6" font-size="5.5" x="154" y="135">por agente</text>
 </g>
-<rect height="22" rx="4" stroke="#F2B45C" stroke-width="1.5" width="100" x="60" y="156"></rect><text fill="#F2B45C" font-family="monospace" font-size="6.5" x="66" y="170">humano decide no fim</text>
+<rect height="22" rx="4" stroke="#AA85B1" stroke-width="1.5" width="100" x="60" y="156"></rect><text fill="#AA85B1" font-family="monospace" font-size="6.5" x="66" y="170">humano decide no fim</text>
 <text fill="#6C6580" font-family="monospace" font-size="6.5" x="30" y="194">a equipe cresceu; o dono da decisêÂ£o nêÂ£o mudou</text>
 </svg></div>
 </div>
